@@ -76,8 +76,7 @@ Keine
 ||--loglevel=<level>|Setzt das loglevel auf einen bestimmten Wert <br/> 1=error 2=info 3=debug 4=trace|
 ||--markfile=<markfilename>|setzt einen anderen <markfilename>, nur für Testzwecke|
 ||--nopid|erstellt keine markad.pid Datei im Aufnahmeverzeichnis|
-||--online={1,2} <br/> default is 1 | Wenn dieser Parameter angegeben ist, wird markad bei Aufruf mit cmd=before bereits während der Aufzeichnung
-gestartet. <br/> Ist --online=2 angegeben, passiert dies bei jeder Aufnahme, sonst nur bei live-Aufnahmen. <br/> Online-Scan startet ca. 10 Sekunden nach Beginn der Aufnahme und wird danach alle 15 Sekunden fortgesetzt.|
+||--online={1,2} <br/> default is 1 | Wenn dieser Parameter angegeben ist, wird markad bei Aufruf mit cmd=before bereits während der Aufzeichnung gestartet. <br/> Ist --online=2 angegeben, passiert dies bei jeder Aufnahme, sonst nur bei live-Aufnahmen. <br/> Online-Scan startet ca. 10 Sekunden nach Beginn der Aufnahme und wird danach alle 15 Sekunden fortgesetzt.|
 ||--pass1only|Nur den ersten Durchgang (Marken setzen)|
 ||--pass2only|Nur den zweiten Durchgang (Überlappungserkennung)|
 ||--svdrphost|Zielrechner für OSD-Meldungen. Default: 127.0.0.1|
