@@ -56,30 +56,12 @@ Keine
 ## Konfiguration==
 
 ### Optionen
-{| border=1 cellpadding=2 cellspacing=0
-|- bgcolor=#efefef
-!Kurz
-!Lang
-!Beschreibung
-|-
-| '''-b'''
-| '''--background'''
-| lässt markad als Hintergrundprozess laufen
-|-
-| '''-d'''
-| '''--disable=<option>'''
-| Schaltet Dekodierungen ab (nur verwenden, wenn man weiss was man macht!)
-1 = Videodekodierung abschalten, 2 = Audiodekodierung abschalten, 3 = Video- und Audiodekodierung abschalten
-|-
-| '''-i'''
-| '''--ignoreinfo=<info>'''
-| Ignoriert Informationen aus der info-Datei
-4 = Timerinfo ignorieren
-|-
-| '''-l'''
-| '''--logocachedir'''
-| Verzeichnis der Vergleichslogos
-|-
+|Kurz|Lang|Beschreibung|
+|----|:-------:|----------:|
+| -b|--background|lässt markad als Hintergrundprozess laufen|
+|-d|--disable=<option>|Schaltet Dekodierungen ab (nur verwenden, wenn man weiss was man macht!)1 = Videodekodierung abschalten, 2 = Audiodekodierung abschalten, 3 = Video- und Audiodekodierung abschalten|
+|-i|--ignoreinfo=<info>|Ignoriert Informationen aus der info-Datei 4 = Timerinfo ignorieren|
+|-l|--logocachedir|Verzeichnis der Vergleichslogos|
 | '''-p'''
 | '''--priority'''
 | Priorität wenn markad als Hintergrundprozess läuft [20...-20] default: 20
