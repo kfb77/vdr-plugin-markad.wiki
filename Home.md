@@ -92,8 +92,8 @@ Keine
 
 ## Softwareanforderungen
 * VDR >= 1.6
-* zumindest libavcodec >= 56.8.0 (ffmpeg V2)
-* empfohlen libavcodec >= 57.107.100 (ffmpeg V3.4.8)
+* zumindest libavcodec >= 56.8.0 (FFmpeg V2)
+* empfohlen libavcodec >= 57.107.100 (FFmpeg V3.4.8)
 
 ## aktuelle stable Version
 https://github.com/kfb77/vdr-plugin-markad
