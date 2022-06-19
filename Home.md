@@ -30,6 +30,8 @@ Die Logoerkennung benötigt 4 Schritte:
 
 Wenn das Bild im Kontrast zum Logo zu hell ist, liefert die Kantendetektierung schlechte Ergebnisse. Dann kann es vorkommen, das ein Logowechsel nicht oder zu viel erkannt wird.
 
+## Optimierung der Marken
+
 ## Probleme
 
 markad kann den Anfang und das Ende einer Sendung markieren, dies erfolgt nach den gleichen Kriterien wie bei der Markierung von Werbeblöcken (wenn keine Start-/Endemarkierung erkannt werden kann wird der Zeitpunkt für den Timervorlauf/-nachlauf verwendet).
@@ -52,6 +54,7 @@ Keine
 * empfohlen libavcodec >= 57.107.100 (ffmpeg V3.4.8)
 
 ## Installation
+git clone git://github.com/kfb77/vdr-plugin-markad
 
 ## Konfiguration
 
@@ -93,10 +96,6 @@ Wer ohne Kopie schneiden möchte, sollte sich [[cutinplace]] mal genauer anschau
 
 ### Werbung überspringen
 Für das überspringen der von markad erzeugten Schnittmarken, bei der Wiedergabe von Aufnahmen, empfiehlt sich der [[jumpplay-patch]].
-
-# Entwickler
-
- git clone git://github.com/kfb77/vdr-plugin-markad
 
 ## Aktuelle Version
 https://github.com/kfb77/vdr-plugin-markad
