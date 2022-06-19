@@ -18,7 +18,9 @@ Markad ist jeweils als eigenständiges Programm oder als Plugin verfügbar.
 * Schwarze, vertikale Balken bei Sendungen im Format 4:3 (Bildseitenverhältnis 16:9)
 * Änderung des Logos
 
-  Beispiel für die Änderung des Bildseitenverhältnisses von 4:3 auf 16:9,
+### Beispiel für die Änderung des Bildseitenverhältnisses von 4:3 auf 16:9
+
+![xxx](https://github.com/kfb77/vdr-plugin-markad/wiki/images/Markad_AspectRatio.jpg)
   das linke Frame ist in 4:3, die rechten beiden in 16:9. 
   Die Auflösung des Videostreams betrug nur 544x576i25, deshalb ist die
   Änderung mit bloßem Auge nicht wirklich ersichtlich
