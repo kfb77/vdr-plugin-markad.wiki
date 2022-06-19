@@ -124,12 +124,14 @@ Keine
 * **make install** um das Programm zu installieren
 
 ### Beispiel Debian/Ubuntu
-`cd /usr/src`
-`sudo apt-get install build-essential git vdr-dev libavcodec-dev libavformat-dev libavfilter-dev libswresample-dev`
-`git clone git://github.com/kfb77/vdr-plugin-markad`
-`cd vdr-plugin-markad`
-`make all && make install`
-`service vdr restart`
+```
+cd /usr/src
+sudo apt-get install build-essential git vdr-dev libavcodec-dev libavformat-dev libavfilter-dev libswresample-dev
+git clone git://github.com/kfb77/vdr-plugin-markad
+cd vdr-plugin-markad
+make all && make install
+service vdr restart
+```
 
 ## Konfiguration
 
