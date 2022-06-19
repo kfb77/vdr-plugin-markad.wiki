@@ -94,7 +94,7 @@ Wer ohne Kopie schneiden möchte, sollte sich [[cutinplace]] mal genauer anschau
 ### Werbung überspringen
 Für das überspringen der von markad erzeugten Schnittmarken, bei der Wiedergabe von Aufnahmen, empfiehlt sich der [[jumpplay-patch]].
 
-#Entwickler
+# Entwickler
 
  git clone git://github.com/kfb77/vdr-plugin-markad
 
