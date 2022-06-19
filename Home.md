@@ -18,33 +18,7 @@ Markad ist jeweils als eigenständiges Programm oder als Plugin verfügbar.
 * Schwarze, vertikale Balken bei Sendungen im Format 4:3 (Bildseitenverhältnis 16:9)
 * Änderung des Logos
 
-### Beispiel für die Änderung des Bildseitenverhältnisses von 4:3 auf 16:9
-
-![](https://github.com/kfb77/vdr-plugin-markad/wiki/images/Markad_AspectRatio.jpg)
-
-Das linke Frame ist in 4:3, die rechten beiden in 16:9. Die Auflösung des Videostreams betrug nur 544x576i25, deshalb ist die Änderung mit bloßem Auge nicht wirklich ersichtlich. Die Werbeerkennung erfolgt hier aufgrund der Änderung des Bildseitenverhältnisses
-
-
-### Beispiel für eine Sendung in 4:3 Letterbox
- 
-Linker Frame ist im Bildseitenverhältnis 4:3 mit großen horizontalen Balken, auf die eine Sendung im Kinoformat folgt (1,85:1 oder 2,35:1). Die rechten beiden Frames im Bildseitenverhältnis 16:9 mit dünneren horizontalen Balken.
-  Die Auflösung des Videostreams betrug 720x576i
-  [[Datei:Markad_pro7letterbox.jpg]]
-  Die Werberkennung (bzw. Erkennung des Filmendes) erfolgt beim Film links aufgrund der
-  Änderung des Bildseitenverhältnisses, beim Film rechts aufgrund der schwarzen horizontalen
-  Balken (oder wenn vorhanden anhand einer DolbyDigital5.1 Tonspur)
-
-====HD-Material====
-
-* Änderung der Anzahl verwendeter Tonkanäle bei DolbyDigital Tonspuren (Werbung derzeit immer 2-Kanal)
-* Schwarze, vertikale Balken bei Sendungen im Format 4:3 (Bildseitenverhältnis 16:9)
-* Änderung des Logos
-
-  Beispiel für eine "HD"-Sendung im Format 4:3 bei einer Auflösung von 1920x1080i
-  [[Datei:Markad_voxhd43.jpg]]
-  Die Werbeerkennung erfolgt hier aufgrund der vertikalen schwarzen Balken
-
-===Logoerkennung===
+## Logoerkennung
 
 Die Logoerkennung benötigt 4 Schritte: 
 
@@ -53,41 +27,35 @@ Die Logoerkennung benötigt 4 Schritte:
 * Maskierung mit vorhandenem Logo
 * Vergleich des Ergebnisses mit dem vorhandenem Logo (aus dem letztem Schritt)
 
-  Beispiel für eine Logoerkennung bei der nur die Luminanz-/Helligkeits-Information Y zur
-  korrekten Erkennung benötigt wird. Das dritte Bild entspricht dem manuell Extrahiertem
-  Logo (Option -L), das standardmäßig in /var/lib/markad zu finden ist<br>
-  [[Datei:Logoerkennung.png]]
-
 Wenn das Bild im Kontrast zum Logo zu hell ist, liefert die Kantendetektierung schlechte
-Ergebnisse. Dann kann es vorkommen,<br>das ein Logowechsel nicht oder zuviel erkannt wird.
+Ergebnisse. Dann kann es vorkommen, das ein Logowechsel nicht oder zu viel erkannt wird.
 
-==Probleme==
+## Probleme
 
-markad kann den Anfang und das Ende einer Sendung markieren, dies erfolgt nach den gleichen Kriterien wie bei der Markierung von Werbeblöcken (wenn keine Start-/Endemarkierung erkannt werden kann wird der Zeitpunkt für den
-Timervorlauf/-nachlauf verwendet).
+markad kann den Anfang und das Ende einer Sendung markieren, dies erfolgt nach den gleichen Kriterien wie bei der Markierung von Werbeblöcken (wenn keine Start-/Endemarkierung erkannt werden kann wird der Zeitpunkt für den Timervorlauf/-nachlauf verwendet).
 
 Bei folgenden Konstellationen liefert markad schlechte Ergebnisse bei der Start-/Endeerkennung:
 
 * einer Sendung in 16:9/Stereo folgt eine weitere Sendung in 16:9/Stereo ohne Logounterbrechung 
 * einer Sendung in 4:3 folgt eine weitere Sendung in 4:3 ohne Wechsel des Bildseitenverhältnisses
 
-Generell ist die Logoerkennung die '''schlechteste''' aller möglichen Erkennungsarten, denn:
+Generell ist die Logoerkennung die schlechteste aller möglichen Erkennungsarten, denn:
 
 * Senderlogos werden nicht am Beginn einer Sendung gezeigt, sondern n Sekunden später (bzw. hüpfen von der Mitte an die spätere Endposition), markad markiert aber erst bei sicher erkanntem Logo
 * Einzelne Spots direkt vor dem eigentlichen Werbeblock werden mit Senderlogo ausgestrahlt, diese werden fälschlicherweise Teil der Sendung
 
-==Hardwareanforderungen==
+## Hardwareanforderungen==
 Keine
 
-==Softwareanforderungen==
+## Softwareanforderungen==
 * VDR >= 1.6
 * libavcodec >= 51 (für HDTV >= 52)
 
-==Installation==
+## Installation==
 
-==Konfiguration==
+## Konfiguration==
 
-==Optionen==
+### Optionen
 {| border=1 cellpadding=2 cellspacing=0
 |- bgcolor=#efefef
 !Kurz
