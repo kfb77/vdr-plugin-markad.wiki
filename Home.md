@@ -44,16 +44,16 @@ Generell ist die Logoerkennung die schlechteste aller möglichen Erkennungsarten
 * Senderlogos werden nicht am Beginn einer Sendung gezeigt, sondern n Sekunden später (bzw. hüpfen von der Mitte an die spätere Endposition), markad markiert aber erst bei sicher erkanntem Logo
 * Einzelne Spots direkt vor dem eigentlichen Werbeblock werden mit Senderlogo ausgestrahlt, diese werden fälschlicherweise Teil der Sendung
 
-## Hardwareanforderungen==
+## Hardwareanforderungen
 Keine
 
-## Softwareanforderungen==
+## Softwareanforderungen
 * VDR >= 1.6
 * libavcodec >= 51 (für HDTV >= 52)
 
-## Installation==
+## Installation
 
-## Konfiguration==
+## Konfiguration
 
 ### Optionen
 |Kurz|Lang|Beschreibung|
@@ -91,14 +91,14 @@ Um das Schnittmarken zu verschieben, sollte man die Aufnahme starten und die ein
 
 Wer ohne Kopie schneiden möchte, sollte sich [[cutinplace]] mal genauer anschauen.
 
-### Werbung überspringen===
+### Werbung überspringen
 Für das überspringen der von markad erzeugten Schnittmarken, bei der Wiedergabe von Aufnahmen, empfiehlt sich der [[jumpplay-patch]].
 
 #Entwickler
 
  git clone git://github.com/kfb77/vdr-plugin-markad
 
-## Aktuelle Version==
+## Aktuelle Version
 https://github.com/kfb77/vdr-plugin-markad
 
-## Link
+## Links
