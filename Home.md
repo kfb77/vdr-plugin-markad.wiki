@@ -78,53 +78,32 @@ Keine
 ||--loglevel=<level>|Setzt das loglevel auf einen bestimmten Wert 1=error 2=info 3=debug 4=trace|
 ||--markfile=<markfilename>|setzt einen anderen <markfilename>, nur für Testzwecke|
 ||--nopid|erstellt keine markad.pid Datei im Aufnahmeverzeichnis|
-|
-| '''--online={1,2} (default is 1)'''
-| Wenn dieser Parameter angegeben ist, wird markad bei Aufruf mit cmd=before bereits während der Aufzeichnung
+||--online={1,2} (default is 1)|Wenn dieser Parameter angegeben ist, wird markad bei Aufruf mit cmd=before bereits während der Aufzeichnung
 gestartet. Ist --online=2 angegeben, passiert dies bei jeder Aufnahme, sonst nur bei live-Aufnahmen.
-Der Online-Scan startet ca. 10 Sekunden nach Beginn der Aufnahme und wird danach alle 15 Sekunden fortgesetzt.
-|-
+Der Online-Scan startet ca. 10 Sekunden nach Beginn der Aufnahme und wird danach alle 15 Sekunden fortgesetzt.|
+||--pass1only|Nur den ersten Durchgang (Marken setzen)|
+||--pass2only|Nur den zweiten Durchgang (Überlappungserkennung)|
+||--svdrphost|Zielrechner für OSD-Meldungen. Default: 127.0.0.1|
+||--svdrpport|Port für OSD-Meldung. Wird aus der /etc/services gelesen, default: 2001|
 |
-| '''--pass1only'''
-| Nur den ersten Durchgang (Marken setzen)
-|-
-|
-| '''--pass2only'''
-| Nur den zweiten Durchgang (Überlappungserkennung)
-|-
-|
-| '''--svdrphost'''
-| Zielrechner für OSD-Meldungen. Default: 127.0.0.1
-|-
-|
-| '''--svdrpport'''
-| Port für OSD-Meldung. Wird aus der /etc/services gelesen, default: 2001
-|-
-|}
 
-==Tipps==
-===Schneidefunktion===
+## Tipps==
+### Schneidefunktion===
 Wer mit markad Werbung in Filmen markiert hat, sollte nicht unbesehen die Schneidefunktion in VDR für diesen Film aktivieren. Je nachdem, wie ein Sender Werbung einblendet, können einige Werbebilder erhalten bleiben oder einige Filmbilder zuviel rausgeschnitten werden. Auch am Anfang können Szenen verloren gehen, wenn z. B, der Film schon begonnen hat, aber der Text mit dem Vorspann erst später gezeigt wird.
 
-===Schnittmarken verschieben===
+### Schnittmarken verschieben===
 Um das Schnittmarken zu verschieben, sollte man die Aufnahme starten und die einzelnen Schnittmarken mit den Tasten {{button neutral|7}} (springt zurück) oder {{button neutral|9}} (springt vor) der [[Fernbedienung]] ansteuern und mit {{button neutral|4}} (zurück) oder {{button neutral|6}} (vor) feinjustieren. Ist man mit dem Ergebnis zufrieden, drückt man die {{button neutral|2}}: Der Schnitt wird nun gestartet. Eine Ausführliche Beschreibung zum Thema Schneiden einer Aufzeichnung findet Ihr hier: [[Benutzerhandbuch#Schneiden_einer_Aufzeichnung|Benutzerhandbuch]]
 
 Wer ohne Kopie schneiden möchte, sollte sich [[cutinplace]] mal genauer anschauen.
 
-===Werbung überspringen===
+### Werbung überspringen===
 Für das überspringen der von markad erzeugten Schnittmarken, bei der Wiedergabe von Aufnahmen, empfiehlt sich der [[jumpplay-patch]].
 
-==Entwickler==
+#Entwickler
 
- git clone git://projects.vdr-developer.org/vdr-plugin-markad.git
+ git clone git://github.com/kfb77/vdr-plugin-markad
 
-==Aktuelle Version==
-[hxxps://projects.vdr-developer.org/projects/plg-markad/repository master]
+## Aktuelle Version==
+https://github.com/kfb77/vdr-plugin-markad
 
-==Links==
-# [http://projects.vdr-developer.org/projects/plg-markad Homepage des Programms]
-
-[[Kategorie:Software]]
-[[Kategorie:Timer- und Aufnahmeplugins]]
-{{i18n|markad}}
-
+## Link
