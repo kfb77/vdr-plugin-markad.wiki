@@ -127,10 +127,10 @@ Keine
 ```
 cd /usr/src
 sudo apt-get install build-essential git vdr-dev libavcodec-dev libavformat-dev libavfilter-dev libswresample-dev
-git clone git://github.com/kfb77/vdr-plugin-markad
+sudo git clone git://github.com/kfb77/vdr-plugin-markad
 cd vdr-plugin-markad
-make all && make install
-service vdr restart
+sudo make all && sudo make install
+sudo service vdr restart
 ```
 
 ## Konfiguration
