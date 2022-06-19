@@ -1,5 +1,5 @@
 ==Beschreibung==
-'''Autor:''' Jochen Dolze
+Autor: Jochen Dolze
 
 Ein Programm zum automatischen '''Setzen von Schnittmarken bei Werbeeinblendungen ''während'' einer Sendung'''. Zusätzlich versucht markad noch den Start und das Ende einer Sendung zu erkennen, dies kann aber ''nur unter bestimmten Umständen richtig erfolgen und ist nicht Hauptaufgabe'' des Programms.
 
