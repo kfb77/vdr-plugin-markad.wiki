@@ -95,10 +95,16 @@ Keine
 * zumindest libavcodec >= 56.8.0 (FFmpeg V2)
 * empfohlen libavcodec >= 57.107.100 (FFmpeg V3.4.8)
 
-## aktuelle stable Version
-https://github.com/kfb77/vdr-plugin-markad
+## Versionen
+### produktive Version
+[https//github.com/kfb77/vdr-plugin-markad](https://github.com/kfb77/vdr-plugin-markad/tree/master)
 
-## aktuelle Entwickler Version
+Das jeweils aktuelle Tag ist die empfohlene Version für Distributionen oder das selbst gebaute Programm.
+
+### Entwickler Code
+[https//github.com/kfb77/vdr-plugin-markad/tree/V03](https://github.com/kfb77/vdr-plugin-markad/tree/V03)
+
+Dies ist der aktuelle Stand der Weiterentwicklung. Hier gibt es keine Tags oder Versionen. Nutzung nur zu Testzwecken.
 
 ## Distributionen
 
