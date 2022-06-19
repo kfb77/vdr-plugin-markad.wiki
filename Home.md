@@ -82,11 +82,11 @@ Keine
 ||--svdrphost|Zielrechner für OSD-Meldungen. Default: 127.0.0.1|
 ||--svdrpport|Port für OSD-Meldung. Wird aus der /etc/services gelesen, default: 2001|
 
-## Tipps==
-### Schneidefunktion===
+## Tipps
+### Schneidefunktion
 Wer mit markad Werbung in Filmen markiert hat, sollte nicht unbesehen die Schneidefunktion in VDR für diesen Film aktivieren. Je nachdem, wie ein Sender Werbung einblendet, können einige Werbebilder erhalten bleiben oder einige Filmbilder zuviel rausgeschnitten werden. Auch am Anfang können Szenen verloren gehen, wenn z. B, der Film schon begonnen hat, aber der Text mit dem Vorspann erst später gezeigt wird.
 
-### Schnittmarken verschieben===
+### Schnittmarken verschieben
 Um das Schnittmarken zu verschieben, sollte man die Aufnahme starten und die einzelnen Schnittmarken mit den Tasten {{button neutral|7}} (springt zurück) oder {{button neutral|9}} (springt vor) der [[Fernbedienung]] ansteuern und mit {{button neutral|4}} (zurück) oder {{button neutral|6}} (vor) feinjustieren. Ist man mit dem Ergebnis zufrieden, drückt man die {{button neutral|2}}: Der Schnitt wird nun gestartet. Eine Ausführliche Beschreibung zum Thema Schneiden einer Aufzeichnung findet Ihr hier: [[Benutzerhandbuch#Schneiden_einer_Aufzeichnung|Benutzerhandbuch]]
 
 Wer ohne Kopie schneiden möchte, sollte sich [[cutinplace]] mal genauer anschauen.
