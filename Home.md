@@ -3,25 +3,20 @@
 * Autor:  Jochen Dolze
 * aktueller Entwickler: kfb77 (Kontakt via vdr-portal.de)
 
-Ein Programm zum automatischen Setzen von Schnittmarken bei Werbeeinblendungen während einer Sendung. Zusätzlich versucht markad noch den Start und das Ende einer Sendung zu erkennen, dies kann aber ''nur unter bestimmten Umständen richtig erfolgen und ist nicht Hauptaufgabe'' des Programms.
+Ein Programm zum automatischen Setzen von Schnittmarken bei Werbeeinblendungen während einer Sendung. Zusätzlich versucht markad noch den Start und das Ende einer Sendung zu erkennen, dies kann aber nur unter bestimmten Umständen richtig erfolgen und ist nicht Hauptaufgabe des Programms.
 
-Anschließend kann man beim Abspielen mit Hilfe der Schnittmarken die Werbung überspringen oder die Aufnahme schneiden lassen. Je nach Sender und Sendung ist die Erkennung jedoch nicht perfekt und sollte manuell kontrolliert/überarbeitet werden.
+Anschließend kann man beim Abspielen mit Hilfe der Schnittmarken die Werbung überspringen oder die Aufnahme schneiden lassen. Je nach Sender und Sendung ist die Erkennung jedoch nicht perfekt und sollte manuell kontrolliert und ggf. überarbeitet werden.
 
 Markad ist jeweils als eigenständiges Programm oder als Plugin verfügbar.
 
-===Status===
-Letztes Update 09/2012
-
-==Funktionsweise==
-
-===Merkmale für Marken===
-
-====SD-Material====
+# Funktionsweise
+## Merkmale für Marken
 
 * Änderung des Bildseitenverhältnisses von 4:3 auf 16:9 (und umgekehrt)
-* Änderung der Anzahl verwendeter Tonkanäle bei DolbyDigital Tonspuren (Werbung derzeit immer 2-Kanal)
+* Änderung der Anzahl verwendeter Tonkanäle bei DolbyDigital Tonspuren (Werbung bei den meisten Sendern derzeit 2-Kanal)
 * Schwarze, horizontale Balken ("letterbox") bei Sendungen im Format 4:3 und 16:9
-* Änderung des Logos bei Sendungen im Format 16:9
+* Schwarze, vertikale Balken bei Sendungen im Format 4:3 (Bildseitenverhältnis 16:9)
+* Änderung des Logos
 
   Beispiel für die Änderung des Bildseitenverhältnisses von 4:3 auf 16:9,
   das linke Frame ist in 4:3, die rechten beiden in 16:9. 
