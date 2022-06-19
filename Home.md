@@ -87,13 +87,6 @@ Wer ohne Kopie schneiden möchte, sollte sich [[cutinplace]] mal genauer anschau
 Für das überspringen der von markad erzeugten Schnittmarken, bei der Wiedergabe von Aufnahmen, empfiehlt sich der [[jumpplay-patch]].
 
 # Installation
-## Hardwareanforderungen
-Keine
-
-## Softwareanforderungen
-* VDR >= 1.6
-* zumindest libavcodec >= 56.8.0 (FFmpeg V2)
-* empfohlen libavcodec >= 57.107.100 (FFmpeg V3.4.8)
 
 ## Versionen
 ### produktive Version
@@ -107,9 +100,36 @@ Das jeweils aktuelle Tag ist die empfohlene Version für Distributionen oder das
 Dies ist der aktuelle Stand der Weiterentwicklung. Hier gibt es keine Tags oder Versionen. Nutzung nur zu Testzwecken.
 
 ## Distributionen
+Folgende Distributionen stellen markad zur Verfügung
+* **yavdr** (vdr-plugin-markad-ng: [Ubuntu 20.04](https://launchpad.net/~yavdr/+archive/ubuntu/experimental-vdr), [Ubuntu 22.04](https://launchpad.net/~seahawk1986-hotmail/+archive/ubuntu/jammy-vdr))
+* **[MLD](https://www.minidvblinux.de/?lc=de)**
+* **[VDR4Arch](https://github.com/VDR4Arch/vdr4arch)**
+
+
+## Hardwareanforderungen
+Keine
+
+## Softwareanforderungen
+* build-essential (gcc >= 4.8.4)
+* git
+* vdr-dev         (>= version 2.2)
+* libavcodec-dev  (zumindest libavcodec >= 56.8.0 (FFmpeg V2), empfohlen libavcodec >= 57.107.100 (FFmpeg V3.4.8))
+* libavformat-dev
+* libavfilter-dev
+* libswresample-dev
 
 ## Installation aus Source Code
-git clone git://github.com/kfb77/vdr-plugin-markad
+* **git clone git://github.com/kfb77/vdr-plugin-markad** um den Source Code herunterzuladen
+* **make all** um das Programm zu kompilieren
+* **make install** um das Programm zu installieren
+
+### Beispiel Debian/Ubuntu
+`cd /usr/src`
+`sudo apt-get install build-essential git vdr-dev libavcodec-dev libavformat-dev libavfilter-dev libswresample-dev`
+`git clone git://github.com/kfb77/vdr-plugin-markad`
+`cd vdr-plugin-markad`
+`make all && make install`
+`service vdr restart`
 
 ## Konfiguration
 
