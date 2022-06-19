@@ -20,16 +20,14 @@ Markad ist jeweils als eigenständiges Programm oder als Plugin verfügbar.
 
 ### Beispiel für die Änderung des Bildseitenverhältnisses von 4:3 auf 16:9
 
-![xxx](https://github.com/kfb77/vdr-plugin-markad/wiki/images/Markad_AspectRatio.jpg)
-  das linke Frame ist in 4:3, die rechten beiden in 16:9. 
-  Die Auflösung des Videostreams betrug nur 544x576i25, deshalb ist die
-  Änderung mit bloßem Auge nicht wirklich ersichtlich
-  [[Datei:Markad_cc43_169.jpg]]
-  Die Werbeerkennung erfolgt hier aufgrund der Änderung des Bildseitenverhältnisses
+![](https://github.com/kfb77/vdr-plugin-markad/wiki/images/Markad_AspectRatio.jpg)
 
-  Beispiel für eine Sendung in 4:3 Letterbox (linker Frame im Bildseitenverhältnis 4:3 mit
-  großen horizontalen Balken), auf die eine Sendung im Kinoformat folgt (1,85:1 oder 2,35:1
-  - die rechten beiden Frames im Bildseitenverhältnis 16:9 mit dünneren horizontalen Balken).
+Das linke Frame ist in 4:3, die rechten beiden in 16:9. Die Auflösung des Videostreams betrug nur 544x576i25, deshalb ist die Änderung mit bloßem Auge nicht wirklich ersichtlich. Die Werbeerkennung erfolgt hier aufgrund der Änderung des Bildseitenverhältnisses
+
+
+### Beispiel für eine Sendung in 4:3 Letterbox
+ 
+Linker Frame ist im Bildseitenverhältnis 4:3 mit großen horizontalen Balken, auf die eine Sendung im Kinoformat folgt (1,85:1 oder 2,35:1). Die rechten beiden Frames im Bildseitenverhältnis 16:9 mit dünneren horizontalen Balken.
   Die Auflösung des Videostreams betrug 720x576i
   [[Datei:Markad_pro7letterbox.jpg]]
   Die Werberkennung (bzw. Erkennung des Filmendes) erfolgt beim Film links aufgrund der
