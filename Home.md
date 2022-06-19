@@ -3,20 +3,21 @@
 * Autor:  Jochen Dolze
 * aktueller Entwickler: kfb77 (Kontakt via vdr-portal.de)
 
-Ein Programm zum automatischen Setzen von Schnittmarken bei Werbeeinblendungen während einer Sendung. Zusätzlich versucht markad noch den Start und das Ende einer Sendung zu erkennen, dies kann aber nur unter bestimmten Umständen richtig erfolgen und ist nicht Hauptaufgabe des Programms.
+Ein Programm zum automatischen Setzen von Schnittmarken bei Werbeeinblendungen während einer Sendung. Zusätzlich versucht markad noch den Start und das Ende einer Sendung zu erkennen.
 
-Anschließend kann man beim Abspielen mit Hilfe der Schnittmarken die Werbung überspringen oder die Aufnahme schneiden lassen. Je nach Sender und Sendung ist die Erkennung jedoch nicht perfekt und sollte manuell kontrolliert und ggf. überarbeitet werden.
+Anschließend kann man beim Abspielen mit Hilfe der Schnittmarken die Werbung überspringen oder die Aufnahme mittels VDR, externer Schnittprogramme (z.B. ProjectX) oder markad selbst schneiden lassen. Je nach Sender und Sendung ist die Erkennung jedoch nicht perfekt und sollte manuell kontrolliert und ggf. überarbeitet werden.
 
-Markad ist jeweils als eigenständiges Programm oder als Plugin verfügbar.
+Markad ist ein eigenständiges Programm, das über manuellem Command Line Aufruf, durch eigene Skripe, oder vom VDR durch das markad Plugin gestartet werden kann.
 
 # Funktionsweise
 ## Merkmale für Marken
-
-* Änderung des Bildseitenverhältnisses von 4:3 auf 16:9 (und umgekehrt)
+Folgende Merkmale werden zu Erkennung der Marken verwendet, Priorität in dieser Reihenfolge, falls mehrere Merkmale erkannt werden:
 * Änderung der Anzahl verwendeter Tonkanäle bei DolbyDigital Tonspuren (Werbung bei den meisten Sendern derzeit 2-Kanal)
+* Änderung des Bildseitenverhältnisses von 4:3 auf 16:9 (und umgekehrt)
 * Schwarze, horizontale Balken ("letterbox") bei Sendungen im Format 4:3 und 16:9
 * Schwarze, vertikale Balken bei Sendungen im Format 4:3 (Bildseitenverhältnis 16:9)
 * Änderung des Logos
+* kurzes vollständig schwarzes Bild 
 
 ## Logoerkennung
 
@@ -27,8 +28,7 @@ Die Logoerkennung benötigt 4 Schritte:
 * Maskierung mit vorhandenem Logo
 * Vergleich des Ergebnisses mit dem vorhandenem Logo (aus dem letztem Schritt)
 
-Wenn das Bild im Kontrast zum Logo zu hell ist, liefert die Kantendetektierung schlechte
-Ergebnisse. Dann kann es vorkommen, das ein Logowechsel nicht oder zu viel erkannt wird.
+Wenn das Bild im Kontrast zum Logo zu hell ist, liefert die Kantendetektierung schlechte Ergebnisse. Dann kann es vorkommen, das ein Logowechsel nicht oder zu viel erkannt wird.
 
 ## Probleme
 
@@ -40,7 +40,6 @@ Bei folgenden Konstellationen liefert markad schlechte Ergebnisse bei der Start-
 * einer Sendung in 4:3 folgt eine weitere Sendung in 4:3 ohne Wechsel des Bildseitenverhältnisses
 
 Generell ist die Logoerkennung die schlechteste aller möglichen Erkennungsarten, denn:
-
 * Senderlogos werden nicht am Beginn einer Sendung gezeigt, sondern n Sekunden später (bzw. hüpfen von der Mitte an die spätere Endposition), markad markiert aber erst bei sicher erkanntem Logo
 * Einzelne Spots direkt vor dem eigentlichen Werbeblock werden mit Senderlogo ausgestrahlt, diese werden fälschlicherweise Teil der Sendung
 
@@ -49,7 +48,8 @@ Keine
 
 ## Softwareanforderungen
 * VDR >= 1.6
-* libavcodec >= 51 (für HDTV >= 52)
+* zumindest libavcodec >= 56.8.0 (ffmpeg V2)
+* empfohlen libavcodec >= 57.107.100 (ffmpeg V3.4.8)
 
 ## Installation
 
