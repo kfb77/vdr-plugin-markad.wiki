@@ -140,5 +140,6 @@ sudo service vdr restart
 Verbesserungsvorschläge, Fragen, Probleme oder Bug Hinweise bitte im [VDR Portal Forum](https://www.vdr-portal.de/) posten.
 
 # Links
+### [VDR](http://www.tvdr.de/)
 ### [VDR Portal Forum](https://www.vdr-portal.de/)
 
