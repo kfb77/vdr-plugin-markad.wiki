@@ -44,36 +44,9 @@ Generell ist die Logoerkennung die schlechteste aller möglichen Erkennungsarten
 * Einzelne Spots direkt vor dem eigentlichen Werbeblock werden mit Senderlogo ausgestrahlt, diese werden fälschlicherweise Teil der Sendung
 
 ## Optimierung der Logo Marken
-Da wie oben beschrieben die Logoerkennung nur beschränkt zuverlässig ist und vom Zeitpunkt teilweise ungenau, versucht markad diese Marken weiter zu optimieren. Folgende Methoden werden hierzu verwendet:
+Da wie oben beschrieben die Logoerkennung nur beschränkt zuverlässig und vom Zeitpunkt teilweise ungenau ist, versucht markad diese Marken weiter zu optimieren. Folgende Methoden werden hierzu verwendet:
 * Erkennen von Szenen, wo das Senderlogo durch Logos der aktuellen Sendung ersetzt wird. Dies wird dann ignoriert
 * Erkennung von kurzen Stellen vor oder nach der Logo Änderung, wo der Ton fehlt oder ein vollständig schwarzer Bildschirm gesendet wird. Logo Marken werden dann auf diese Stellen verschoben.
-
-### Optionen
-|Kurz|Lang|Beschreibung|
-|----|:-------:|----------:|
-| -b|--background|lässt markad als Hintergrundprozess laufen|
-|-d|--disable=<option>|Schaltet Dekodierungen ab (nur verwenden, wenn man weiss was man macht!)1 = Videodekodierung abschalten, 2 = Audiodekodierung abschalten, 3 = Video- und Audiodekodierung abschalten|
-|-i|--ignoreinfo=<info>|Ignoriert Informationen aus der info-Datei 4 = Timerinfo ignorieren|
-|-l|--logocachedir|Verzeichnis der Vergleichslogos|
-|-p|--priority|Priorität wenn markad als Hintergrundprozess läuft [20...-20] default: 20|
-|-r|--ioprio=<class>[,<level>]|I/O-Priorität wenn markad als Hintegrundprozess läuft <class> 1 = Echtzeit (level 0-7, default: 4), 2 = Ausgewogen (level 0-7, default: 4), 3 = Leerlauf|
-|-v|--verbose|erhöht den Log-Level, kann mehrfach angegeben werden|
-|-B|--backupmarks|sichert eine vorhandene marks.vdr nach marks0.vdr|
-|-G|--genindex|erstellt einen Index, wenn der originale Index nicht vorhanden oder defekt ist|
-|-I|--saveinfo|speichert erkannte Änderungen in der info(.vdr) Datei (z.B. Anzahl Kanäle bei Dolbydigital)|
-|-L|--extractlogo=<direction>[,width,[height]]|extrahiert ein Logo von einer Aufnahme ins /tmp-Verzeichnis <br/> <direction> 0 = links oben, 1 = rechts oben, 2 = links unten, 3 = rechts unten<br/> <width>  (50-480), default 192 (SD) 288 (HD) <br/> <height> (20-250), default 100 (SD) 180 (HD)|
-|-O|--OSD|sendet eine OSD-Message an VDR für Start und Ende|
-|-R|--log2rec|speichert das Logfile ins Aufnahmeverzeichnis|
-|-T|--threads=<number>| Anzahl der Threads für libavcodec <br/> max. 16 (default: Anzahl der CPUs)|
-|-V|--version|zeigt die Versionsnummer und beendet markad dann|
-||--loglevel=<level>|Setzt das loglevel auf einen bestimmten Wert <br/> 1=error 2=info 3=debug 4=trace|
-||--markfile=<markfilename>|setzt einen anderen <markfilename>, nur für Testzwecke|
-||--nopid|erstellt keine markad.pid Datei im Aufnahmeverzeichnis|
-||--online={1,2} <br/> default is 1 | Wenn dieser Parameter angegeben ist, wird markad bei Aufruf mit cmd=before bereits während der Aufzeichnung gestartet. <br/> Ist --online=2 angegeben, passiert dies bei jeder Aufnahme, sonst nur bei live-Aufnahmen. <br/> Online-Scan startet ca. 10 Sekunden nach Beginn der Aufnahme und wird danach alle 15 Sekunden fortgesetzt.|
-||--pass1only|Nur den ersten Durchgang (Marken setzen)|
-||--pass2only|Nur den zweiten Durchgang (Überlappungserkennung)|
-||--svdrphost|Zielrechner für OSD-Meldungen. Default: 127.0.0.1|
-||--svdrpport|Port für OSD-Meldung. Wird aus der /etc/services gelesen, default: 2001|
 
 ## Tipps
 ### Schneidefunktion
@@ -135,5 +108,33 @@ sudo service vdr restart
 ```
 
 ## Konfiguration
+### Optionen
+|Kurz|Lang|Beschreibung|
+|----|:-------:|----------:|
+|-b|--background|lässt markad als Hintergrundprozess laufen|
+|-d|--disable=<option>|Schaltet Dekodierungen ab (nur verwenden, wenn man weiss was man macht!)1 = Videodekodierung abschalten, 2 = Audiodekodierung abschalten, 3 = Video- und Audiodekodierung abschalten|
+|-i|--ignoreinfo=<info>|Ignoriert Informationen aus der info-Datei 4 = Timerinfo ignorieren|
+|-l|--logocachedir|Verzeichnis der Vergleichslogos|
+|-p|--priority|Priorität wenn markad als Hintergrundprozess läuft [20...-20] default: 20|
+|-r|--ioprio=<class>[,<level>]|I/O-Priorität wenn markad als Hintegrundprozess läuft <class> 1 = Echtzeit (level 0-7, default: 4), 2 = Ausgewogen (level 0-7, default: 4), 3 = Leerlauf|
+|-v|--verbose|erhöht den Log-Level, kann mehrfach angegeben werden|
+|-B|--backupmarks|sichert eine vorhandene marks.vdr nach marks0.vdr|
+|-G|--genindex|erstellt einen Index, wenn der originale Index nicht vorhanden oder defekt ist|
+|-I|--saveinfo|speichert erkannte Änderungen in der info(.vdr) Datei (z.B. Anzahl Kanäle bei Dolbydigital)|
+|-L|--extractlogo=<direction>[,width,[height]]|extrahiert ein Logo von einer Aufnahme ins /tmp-Verzeichnis <br/> <direction> 0 = links oben, 1 = rechts oben, 2 = links unten, 3 = rechts unten<br/> <width>  (50-480), default 192 (SD) 288 (HD) <br/> <height> (20-250), default 100 (SD) 180 (HD)|
+|-O|--OSD|sendet eine OSD-Message an VDR für Start und Ende|
+|-R|--log2rec|speichert das Logfile ins Aufnahmeverzeichnis|
+|-T|--threads=<number>| Anzahl der Threads für libavcodec <br/> max. 16 (default: Anzahl der CPUs)|
+|-V|--version|zeigt die Versionsnummer und beendet markad dann|
+||--loglevel=<level>|Setzt das loglevel auf einen bestimmten Wert <br/> 1=error 2=info 3=debug 4=trace|
+||--markfile=<markfilename>|setzt einen anderen <markfilename>, nur für Testzwecke|
+||--nopid|erstellt keine markad.pid Datei im Aufnahmeverzeichnis|
+||--online={1,2} <br/> default is 1 | Wenn dieser Parameter angegeben ist, wird markad bei Aufruf mit cmd=before bereits während der Aufzeichnung gestartet. <br/> Ist --online=2 angegeben, passiert dies bei jeder Aufnahme, sonst nur bei live-Aufnahmen. <br/> Online-Scan startet ca. 10 Sekunden nach Beginn der Aufnahme und wird danach alle 15 Sekunden fortgesetzt.|
+||--pass1only|Nur den ersten Durchgang (Marken setzen)|
+||--pass2only|Nur den zweiten Durchgang (Überlappungserkennung)|
+||--svdrphost|Zielrechner für OSD-Meldungen. Default: 127.0.0.1|
+||--svdrpport|Port für OSD-Meldung. Wird aus der /etc/services gelesen, default: 2001|
+
+
 
 # Links
