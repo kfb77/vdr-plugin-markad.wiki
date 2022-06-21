@@ -139,3 +139,5 @@ sudo service vdr restart
 
 
 # Links
+## [VDR Portal Forum](https://www.vdr-portal.de/)
+
