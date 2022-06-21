@@ -48,17 +48,18 @@ Da wie oben beschrieben die Logoerkennung nur beschränkt zuverlässig und vom Z
 * Erkennen von Szenen, wo das Senderlogo durch Logos der aktuellen Sendung ersetzt wird. Dies wird dann ignoriert
 * Erkennung von kurzen Stellen vor oder nach der Logo Änderung, wo der Ton fehlt oder ein vollständig schwarzer Bildschirm gesendet wird. Logo Marken werden dann auf diese Stellen verschoben.
 
-## Tipps
-### Schneidefunktion
-Wer mit markad Werbung in Filmen markiert hat, sollte nicht unbesehen die Schneidefunktion in VDR für diesen Film aktivieren. Je nachdem, wie ein Sender Werbung einblendet, können einige Werbebilder erhalten bleiben oder einige Filmbilder zuviel rausgeschnitten werden. Auch am Anfang können Szenen verloren gehen, wenn z. B, der Film schon begonnen hat, aber der Text mit dem Vorspann erst später gezeigt wird.
+## Schneidefunktionen
+Wer mit markad Werbung in Filmen markiert hat, sollte nicht unbesehen die Schneidefunktion in VDR für diesen Film aktivieren. Je nachdem, wie ein Sender Werbung einblendet, können einige Werbebilder erhalten bleiben oder einige Filmbilder zu viel rausgeschnitten werden. Auch am Anfang können Szenen verloren gehen, wenn z.B., der Film schon begonnen hat, aber der Text mit dem Vorspann erst später gezeigt wird.
 
-### Schnittmarken verschieben
-Um das Schnittmarken zu verschieben, sollte man die Aufnahme starten und die einzelnen Schnittmarken mit den Tasten {{button neutral|7}} (springt zurück) oder {{button neutral|9}} (springt vor) der [[Fernbedienung]] ansteuern und mit {{button neutral|4}} (zurück) oder {{button neutral|6}} (vor) feinjustieren. Ist man mit dem Ergebnis zufrieden, drückt man die {{button neutral|2}}: Der Schnitt wird nun gestartet. Eine Ausführliche Beschreibung zum Thema Schneiden einer Aufzeichnung findet Ihr hier: [[Benutzerhandbuch#Schneiden_einer_Aufzeichnung|Benutzerhandbuch]]
+### Schnittmarken in VDR verschieben
+Um das Schnittmarken zu verschieben, sollte man die Aufnahme starten und die einzelnen Schnittmarken mit den Tasten [7] (springt zurück) oder [9] (springt vor) der Fernbedienung ansteuern und mit [4] (zurück) oder [6] (vor) feinjustieren. Ist man mit dem Ergebnis zufrieden, drückt man die [2]: Der Schnitt wird nun gestartet.
+Wer ohne Kopie schneiden möchte, sollte sich cutinplace mal genauer anschauen.
 
-Wer ohne Kopie schneiden möchte, sollte sich [[cutinplace]] mal genauer anschauen.
+### Werbung in VDR überspringen
+Für das überspringen der von markad erzeugten Schnittmarken, bei der Wiedergabe von Aufnahmen, empfiehlt sich der jumpplay-patch.
 
-### Werbung überspringen
-Für das überspringen der von markad erzeugten Schnittmarken, bei der Wiedergabe von Aufnahmen, empfiehlt sich der [[jumpplay-patch]].
+### Schneiden mit markad
+Aus markad selbst beinhaltet eine Schnittfunktion. Eine manuelle Optimierung der Marken ist hier nicht möglich, die original Aufnahme bleibt aber erhalten. Details zur Nutzung siehe Kapitel "Optionen".
 
 # Installation
 
