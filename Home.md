@@ -137,7 +137,7 @@ sudo service vdr restart
 ||--svdrpport|Port für OSD-Meldung. Wird aus der /etc/services gelesen, default: 2001|
 
 ## Support
-Verbessrungsvorschläge, Fragen, Probleme oder Bugs bitte im [VDR Portal Forum](https://www.vdr-portal.de/) posten.
+Verbesserungsvorschläge, Fragen, Probleme oder Bug Hinweise bitte im [VDR Portal Forum](https://www.vdr-portal.de/) posten.
 
 # Links
 ### [VDR Portal Forum](https://www.vdr-portal.de/)
