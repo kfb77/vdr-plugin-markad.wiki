@@ -30,8 +30,6 @@ Die Logoerkennung benötigt 4 Schritte:
 
 Wenn das Bild im Kontrast zum Logo zu hell ist, liefert die Kantendetektierung schlechte Ergebnisse. Dann kann es vorkommen, das ein Logowechsel nicht oder zu viel erkannt wird.
 
-## Optimierung der Marken
-
 ## Probleme
 
 markad kann den Anfang und das Ende einer Sendung markieren, dies erfolgt nach den gleichen Kriterien wie bei der Markierung von Werbeblöcken (wenn keine Start-/Endemarkierung erkannt werden kann wird der Zeitpunkt für den Timervorlauf/-nachlauf verwendet).
@@ -45,7 +43,10 @@ Generell ist die Logoerkennung die schlechteste aller möglichen Erkennungsarten
 * Senderlogos werden nicht am Beginn einer Sendung gezeigt, sondern n Sekunden später (bzw. hüpfen von der Mitte an die spätere Endposition), markad markiert aber erst bei sicher erkanntem Logo
 * Einzelne Spots direkt vor dem eigentlichen Werbeblock werden mit Senderlogo ausgestrahlt, diese werden fälschlicherweise Teil der Sendung
 
-
+## Optimierung der Logo Marken
+Da wie oben beschrieben die Logoerkennung nur beschränkt zuverlässig ist und vom Zeitpunkt teilweise ungenau, versucht markad diese Marken weiter zu optimieren. Folgende Methoden werden hierzu verwendet:
+* Erkennen von Szenen, wo das Senderlogo durch Logos der aktuellen Sendung ersetzt wird. Dies wird dann ignoriert
+* Erkennung von kurzen Stellen vor oder nach der Logo Änderung, wo der Ton fehlt oder ein vollständig schwarzer Bildschirm gesendet wird. Logo Marken werden dann auf diese Stellen verschoben.
 
 ### Optionen
 |Kurz|Lang|Beschreibung|
