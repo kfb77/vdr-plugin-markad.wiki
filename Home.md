@@ -136,8 +136,9 @@ sudo service vdr restart
 ||--svdrphost|Zielrechner für OSD-Meldungen. Default: 127.0.0.1|
 ||--svdrpport|Port für OSD-Meldung. Wird aus der /etc/services gelesen, default: 2001|
 
-
+## Support
+Verbessrungsvorschläge, Fragen, Probleme oder Bugs bitte im [VDR Portal Forum](https://www.vdr-portal.de/) posten.
 
 # Links
-## [VDR Portal Forum](https://www.vdr-portal.de/)
+### [VDR Portal Forum](https://www.vdr-portal.de/)
 
