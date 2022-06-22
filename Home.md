@@ -128,7 +128,12 @@ sudo service vdr restart
 |-R|--log2rec|speichert das Logfile ins Aufnahmeverzeichnis|
 |-T|--threads=<number>| Anzahl der Threads für libavcodec <br/> max. 16 (default: Anzahl der CPUs)|
 |-V|--version|zeigt die Versionsnummer und beendet markad dann|
-||--ac3reencode|re-encode AC3 Ton Spur und reduziere dabei die Lautstärke der Spur. Ziel ist es eine gleich laute MP2 und AC3 Ton Spur zu haben. Erfordert --cut.
+||--ac3reencode|Re-encode AC3 Ton Spur und reduziere dabei die Lautstärke der Spur. Ziel ist es eine gleichlaute MP2 und AC3 Ton Spur zuerhalten. Erfordert --cut.
+||--autologo=<option>|<option>   * 0 = disable, only use logos from logo cache directory<br/>
+                                 * 1 = deprecated, do not use
+                                 * 2 = enable, find logo from recording and store it in the recording directory (default)
+                                 speed optimized operation mode, use it only on systems with >= 1 GB main memory
+
 ||--cut|schneide Aufnahme auf Basis der ermittelten Marken und speichere das Ergebnis in Aufnahmeverzeichnis. Die originale Aufnahme bleibt erhalten.
 ||--loglevel=<level>|Setzt das loglevel auf einen bestimmten Wert <br/> 1=error 2=info 3=debug 4=trace|
 ||--markfile=<markfilename>|setzt einen anderen <markfilename>, nur für Testzwecke|
@@ -140,12 +145,7 @@ sudo service vdr restart
 ||--svdrpport|Port für OSD-Meldung. Wird aus der /etc/services gelesen, default: 2001|
 
                 
-                  requires --cut
-                --autologo=<option>
-                  <option>   0 = disable, only use logos from logo cache directory
-                             1 = deprecated, do not use
-                             2 = enable, find logo from recording and store it in the recording directory (default)
-                                 speed optimized operation mode, use it only on systems with >= 1 GB main memory
+                  
                 --fulldecode
                   decode all video frame types and set mark position to all frame types
                 --fullencode=<streams>
