@@ -112,7 +112,7 @@ sudo service vdr restart
 ## Konfiguration
 ### Optionen
 |Kurz|Lang|Beschreibung|
-|----|:-------:|---------------------------------------------------------------------------------------------------------------------:|
+|----|:-------:|------------------------------------------:|
 |-b|--background|lässt markad als Hintergrundprozess laufen|
 |-d|--disable=<option>|Schaltet Dekodierungen ab (nur verwenden, wenn man weiss was man macht!)1 = Videodekodierung abschalten, 2 = Audiodekodierung abschalten, 3 = Video- und Audiodekodierung abschalten|
 |-i|--ignoreinfo=<info>|Ignoriert Informationen aus der info-Datei 4 = Timerinfo ignorieren|
@@ -129,7 +129,7 @@ sudo service vdr restart
 |-T|--threads=<number>| Anzahl der Threads für libavcodec <br/> max. 16 (default: Anzahl der CPUs)|
 |-V|--version|zeigt die Versionsnummer und beendet markad dann|
 ||--ac3reencode|Re-encode AC3 Ton Spur und reduziere dabei die Lautstärke der Spur. Ziel ist es eine gleichlaute MP2 und AC3 Ton Spur zuerhalten. Erfordert --cut.|
-||--autologo=<option>|0 = keine automatische Logo Extraktion, benutze vorhande Logos aus dem Logo Cache Verzeichnis<br/> 1 = veraltet, nicht benutzen <br/> 2 = aktiviert, extrahiere Logo aus der Aufnahme und speichere das Logo im Aufnahmeverzeichnis (default)|
+||--autologo=<option>|0 = keine automatische Logo Extraktion, benutze vorhande Logos aus dem Logo Cache Verzeichnis <br/> 1 = veraltet, nicht benutzen <br/> 2 = aktiviert, extrahiere Logo aus der Aufnahme und speichere das Logo im Aufnahmeverzeichnis (default) |
 ||--cut|schneide Aufnahme auf Basis der ermittelten Marken und speichere das Ergebnis in Aufnahmeverzeichnis. Die originale Aufnahme bleibt erhalten.
 ||--loglevel=<level>|Setzt das loglevel auf einen bestimmten Wert <br/> 1=error 2=info 3=debug 4=trace|
 ||--markfile=<markfilename>|setzt einen anderen <markfilename>, nur für Testzwecke|
