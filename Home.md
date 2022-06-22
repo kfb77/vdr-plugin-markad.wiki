@@ -112,7 +112,7 @@ sudo service vdr restart
 ## Konfiguration
 ### Optionen
 |Kurz|Lang|Beschreibung|
-|----|:-------:|-----------------------------------------------------------------------------------:|
+|----|:-------:|------------------------------------------------------------------------------------------------------:|
 |-b|--background|lässt markad als Hintergrundprozess laufen|
 |-d|--disable=<option>|Schaltet Dekodierungen ab (nur verwenden, wenn man weiss was man macht!)1 = Videodekodierung abschalten, 2 = Audiodekodierung abschalten, 3 = Video- und Audiodekodierung abschalten|
 |-i|--ignoreinfo=<info>|Ignoriert Informationen aus der info-Datei 4 = Timerinfo ignorieren|
