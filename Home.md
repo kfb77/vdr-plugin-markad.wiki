@@ -109,13 +109,13 @@ sudo service vdr restart
 ## Konfiguration
 ### Optionen
 |Kurz|Lang|Beschreibung|
-|----|:-------:|------------------------------------------:|
+|:----|:-------|:------------------------------------------|
 |-b|--background|lässt markad als Hintergrundprozess laufen|
 |-d|--disable=<option>|Schaltet Dekodierungen ab (nur verwenden, wenn man weiss was man macht!)1 = Videodekodierung abschalten, 2 = Audiodekodierung abschalten, 3 = Video- und Audiodekodierung abschalten|
 |-i|--ignoreinfo=<info>|Ignoriert Informationen aus der info-Datei 4 = Timerinfo ignorieren|
 |-l|--logocachedir|Verzeichnis der Vergleichslogos|
 |-p|--priority|Priorität wenn markad als Hintergrundprozess läuft [20...-20] default: 20|
-|-r|--ioprio=\<class\>[,\<level\>]|<p style="text-align: left;"> I/O-Priorität vom markad Prozess <br/> class 1 = Echtzeit (level 0-7, default level: 4) <br/> class 2 = Ausgewogen (level 0-7, default level: 4) <br/> class 3 = Leerlauf (hier gibt es keinen Level) <br/> markad default ist class = 3, also Leerlauf. Die ausgewähle I/O Priorität kann auf dem System nur wirken, wenn ein Diskscheduler verwendet wird, der auch I/O Prioritäten unterstützt (zum Beispiel [BFQ](https://docs.kernel.org/block/bfq-iosched.html)). Infos, wie man überprüfen kann welcher Scheduler verwendet wird und wie man diesen ändern kann, gibt es in den Wikis der verwendeten Distribution (zum Beispiel [Ubuntu IOSchedulers Wiki](https://wiki.ubuntu.com/Kernel/Reference/IOSchedulers)). Dieser Wert sollte nicht erhöht werden, da markad sehr I/O intensiv ist und somit andere Anwenung auf dem System beeinträchtigen kann.| </p>
+|-r|--ioprio=\<class\>[,\<level\>] | I/O-Priorität vom markad Prozess <br/> class 1 = Echtzeit (level 0-7, default level: 4) <br/> class 2 = Ausgewogen (level 0-7, default level: 4) <br/> class 3 = Leerlauf (hier gibt es keinen Level) <br/> markad default ist class = 3, also Leerlauf. Die ausgewähle I/O Priorität kann auf dem System nur wirken, wenn ein Diskscheduler verwendet wird, der auch I/O Prioritäten unterstützt (zum Beispiel [BFQ](https://docs.kernel.org/block/bfq-iosched.html)). Infos, wie man überprüfen kann welcher Scheduler verwendet wird und wie man diesen ändern kann, gibt es in den Wikis der verwendeten Distribution (zum Beispiel [Ubuntu IOSchedulers Wiki](https://wiki.ubuntu.com/Kernel/Reference/IOSchedulers)). Dieser Wert sollte nicht erhöht werden, da markad sehr I/O intensiv ist und somit andere Anwenung auf dem System beeinträchtigen kann.| </p>
 |-v|--verbose|erhöht den Log-Level, kann mehrfach angegeben werden|
 |-B|--backupmarks|sichert eine vorhandene marks.vdr nach marks0.vdr|
 |-G|--genindex|erstellt einen Index, wenn der originale Index nicht vorhanden oder defekt ist|
