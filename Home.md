@@ -115,7 +115,7 @@ sudo service vdr restart
 |-i|--ignoreinfo=<info>|Ignoriert Informationen aus der info-Datei 4 = Timerinfo ignorieren|
 |-l|--logocachedir|Verzeichnis der Vergleichslogos|
 |-p|--priority|Priorität wenn markad als Hintergrundprozess läuft [20...-20] default: 20|
-|-r|--ioprio=<class>[,<level>]|I/O-Priorität wenn markad als Hintegrundprozess läuft <class> 1 = Echtzeit (level 0-7, default: 4), 2 = Ausgewogen (level 0-7, default: 4), 3 = Leerlauf|
+|-r|--ioprio=<class>[,<level>]|I/O-Priorität wenn markad als Hintegrundprozess läuft <class> 1 = Echtzeit (level 0-7, default level: 4), 2 = Ausgewogen (level 0-7, default level: 4), 3 = Leerlauf (hier gibt es keinen Level)<br/> markad default ist class = 3, also Leerlauf. die I/O Priorität kann auf dem System nur wirken, wenn ein Diskscheduler verwendet wird, der auch I/O Prioritäten unterstützt (zum Beispiel [BFQ](https://docs.kernel.org/block/bfq-iosched.html)). Infos, wie man überprüfen kann welcher Scheduler verwendet wird und wie man diesen ändern kann, gibt es in den Wikis der verwendeten Distribution (zum Beispiel [Ubuntu IOSchedulers Wiki](https://wiki.ubuntu.com/Kernel/Reference/IOSchedulers)). Dieser Wert sollte nicht erhöht werden, da markad sehr I/O intensiv ist und somit andere Anwenung auf dem System beeinträchtigen kann.|
 |-v|--verbose|erhöht den Log-Level, kann mehrfach angegeben werden|
 |-B|--backupmarks|sichert eine vorhandene marks.vdr nach marks0.vdr|
 |-G|--genindex|erstellt einen Index, wenn der originale Index nicht vorhanden oder defekt ist|
