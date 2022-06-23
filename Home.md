@@ -55,9 +55,6 @@ Wer mit markad Werbung in Filmen markiert hat, sollte nicht unbesehen die Schnei
 Um das Schnittmarken zu verschieben, sollte man die Aufnahme starten und die einzelnen Schnittmarken mit den Tasten [7] (springt zurück) oder [9] (springt vor) der Fernbedienung ansteuern und mit [4] (zurück) oder [6] (vor) feinjustieren. Ist man mit dem Ergebnis zufrieden, drückt man die [2]: Der Schnitt wird nun gestartet.
 Wer ohne Kopie schneiden möchte, sollte sich cutinplace mal genauer anschauen.
 
-### Werbung in VDR überspringen
-Für das überspringen der von markad erzeugten Schnittmarken, bei der Wiedergabe von Aufnahmen, empfiehlt sich der jumpplay-patch.
-
 ### Schneiden mit markad
 Aus markad selbst beinhaltet eine Schnittfunktion. Eine manuelle Optimierung der Marken ist hier nicht möglich, die original Aufnahme bleibt aber erhalten. Details zur Nutzung siehe Kapitel "Optionen".
 
