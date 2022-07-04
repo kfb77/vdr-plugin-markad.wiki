@@ -139,14 +139,13 @@ sudo service vdr restart
 ||--svdrphost|Zielrechner für OSD-Meldungen. Default: 127.0.0.1|
 ||--svdrpport|Port für OSD-Meldung. Wird aus der /etc/services gelesen, default: 2001|
 
-                
-                  
-                
-               
-
 
 ## Support
-Verbesserungsvorschläge, Fragen, Probleme oder Bug Hinweise bitte im [VDR Portal Forum](https://www.vdr-portal.de/) posten.
+Verbesserungsvorschläge, Fragen, Probleme oder Bugs entweder als [Issue](https://github.com/kfb77/vdr-plugin-markad/issues) oder im [VDR Portal Forum](https://www.vdr-portal.de/) posten.
+
+Bei Problemen markad mit zumindest folgenden Parameter ausführen
+markad --loglevel=3 --log2rec nice <Pfad zur Aufnahme>
+und aus dem Aufnahmeverzeichnis die Dateien markad.log, marks und info posten.
 
 # Links
 ### [VDR](http://www.tvdr.de/)
