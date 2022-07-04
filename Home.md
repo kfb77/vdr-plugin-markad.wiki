@@ -1,7 +1,7 @@
 # Beschreibung
 
 * Autor:  Jochen Dolze
-* aktueller Entwickler: kfb77 (Kontakt via vdr-portal.de)
+* aktueller Entwickler: kfb77 (Kontakt via [VDR Portal](https://www.vdr-portal.de/))
 
 Ein Programm zum automatischen Setzen von Schnittmarken bei Werbeeinblendungen während einer Sendung. Zusätzlich versucht markad noch den Start und das Ende einer Sendung zu erkennen.
 
