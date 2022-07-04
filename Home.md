@@ -143,8 +143,10 @@ sudo service vdr restart
 ## Support
 Verbesserungsvorschläge, Fragen, Probleme oder Bugs entweder als [Issue](https://github.com/kfb77/vdr-plugin-markad/issues) oder im [VDR Portal Forum](https://www.vdr-portal.de/) posten.
 
-Bei Problemen markad mit zumindest folgenden Parameter ausführen
+Dabei markad mit zumindest folgenden Parameter ausführen
+
 markad --loglevel=3 --log2rec nice <Pfad zur Aufnahme>
+
 und aus dem Aufnahmeverzeichnis die Dateien markad.log, marks und info posten.
 
 # Links
