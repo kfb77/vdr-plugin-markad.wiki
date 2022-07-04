@@ -147,7 +147,7 @@ Dabei markad mit zumindest folgenden Parameter ausführen
 
 markad --loglevel=3 --log2rec nice \<Pfad zur Aufnahme\>
 
-und aus dem Aufnahmeverzeichnis die Dateien markad.log, marks und info posten.
+und aus dem Aufnahmeverzeichnis die Dateien markad.log, markad.vps, vps.log, marks und info posten.
 
 # Links
 ### [VDR](http://www.tvdr.de/)
