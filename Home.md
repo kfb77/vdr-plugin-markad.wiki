@@ -20,6 +20,7 @@ Folgende Merkmale werden zu Erkennung der Marken verwendet, Priorität in dieser
 * kurzes vollständig schwarzes Bild 
 
 ## Logoerkennung
+### Arbeitsweise
 
 Die Logoerkennung benötigt 4 Schritte: 
 
@@ -29,6 +30,11 @@ Die Logoerkennung benötigt 4 Schritte:
 * Vergleich des Ergebnisses mit dem vorhandenem Logo (aus dem letztem Schritt)
 
 Wenn das Bild im Kontrast zum Logo zu hell ist, liefert die Kantendetektierung schlechte Ergebnisse. Dann kann es vorkommen, das ein Logowechsel nicht oder zu viel erkannt wird.
+
+### Logo Cache
+Logos für den Logo Cache müssen bei Bedarf manuell erzeugt werden, sie sind nicht Bestandteil von markad. Um Probleme bei der Logo Erkennung zu minimieren, muss bei Nutzung des Logo Caches die darin enthaltenden Logos laufend manuell auf Aktualität geprüft werden. Sender wechseln häufig ihr Logo, veraltete Logos im Cache haben zur Folge, dass Logos nicht erkannt werden. Sollten Sender unterschiedliche Logos (zum Beispiel für Live Sendungen) oder Logos an unterschiedlichen Positionen verwenden, darf der Logo Cache für solche Sender nicht verwendet werden. 
+
+Es ist empfohlen, markad bei jeder Aufnahme selbst das Logo erkennen zu lassen (--autologo=2) und auf die Nutzung des Logo Caches grundsätzlich zu verzichten. Ausnahme hiervon sind Aufnahmen kürzer als 10 Minuten, hier ist das Finden des Logo meist nicht zuverlässig möglich.
 
 ## Probleme
 
