@@ -145,7 +145,7 @@ Verbesserungsvorschläge, Fragen, Probleme oder Bugs entweder als [Issue](https:
 
 Dabei markad mit zumindest folgenden Parameter ausführen
 
-markad --loglevel=3 --log2rec nice <Pfad zur Aufnahme>
+markad --loglevel=3 --log2rec nice \<Pfad zur Aufnahme\>
 
 und aus dem Aufnahmeverzeichnis die Dateien markad.log, marks und info posten.
 
