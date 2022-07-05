@@ -142,7 +142,7 @@ sudo service vdr restart
 ||--pass1only|Nur den ersten Durchgang (Marken setzen)|
 ||--pass2only|Nur den zweiten Durchgang (Überlappungserkennung)|
 ||--svdrphost|Zielrechner für OSD-Meldungen. Default: 127.0.0.1|
-||--svdrpport|Port für OSD-Meldung. Wird aus der /etc/services gelesen, default: 2001 bis Version 3.0.24, 6419 ab Version 3.0.25|
+||--svdrpport|Port für OSD-Meldung. Wird, falls vorhanden, aus der /etc/services gelesen. Sonst default: 2001 bis Version 3.0.24, 6419 ab Version 3.0.25|
 
 
 ## Support
