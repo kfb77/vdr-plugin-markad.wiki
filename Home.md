@@ -116,23 +116,23 @@ sudo service vdr restart
 ### Optionen
 |Kurz|Lang|Beschreibung|
 |:----|:-------|:------------------------------------------|
-|-b|--background|lässt markad als Hintergrundprozess laufen|
+|-b|--background|Lässt markad als Hintergrundprozess laufen|
 |-d|--disable=<option>|Schaltet Dekodierungen ab (nur verwenden, wenn man weiss was man macht!)1 = Videodekodierung abschalten, 2 = Audiodekodierung abschalten, 3 = Video- und Audiodekodierung abschalten|
 |-i|--ignoreinfo=<info>|Ignoriert Informationen aus der info-Datei 4 = Timerinfo ignorieren|
 |-l|--logocachedir|Verzeichnis der Vergleichslogos|
 |-p|--priority|Priorität wenn markad als Hintergrundprozess läuft [20...-20] default: 20|
 |-r|--ioprio=\<class\>[,\<level\>] | I/O-Priorität vom markad Prozess <br/> class 1 = Echtzeit (level 0-7, default level: 4) <br/> class 2 = ausgewogen (level 0-7, default level: 4) <br/> class 3 = Leerlauf (hier gibt es keinen Level) <br/> markad default ist class = 3, also Leerlauf. Die ausgewähle I/O Priorität kann auf dem System nur wirken, wenn ein Diskscheduler verwendet wird, der auch I/O Prioritäten unterstützt (zum Beispiel [BFQ](https://docs.kernel.org/block/bfq-iosched.html)). Infos, wie man überprüfen kann welcher Scheduler verwendet wird und wie man diesen ändern kann, gibt es in den Wikis der verwendeten Distribution (zum Beispiel [Ubuntu IOSchedulers Wiki](https://wiki.ubuntu.com/Kernel/Reference/IOSchedulers)). Dieser Wert sollte nicht erhöht werden, da markad sehr I/O intensiv ist und somit andere Anwenung auf dem System beeinträchtigen kann.| </p>
 |-v|--verbose|erhöht den Log-Level, kann mehrfach angegeben werden|
-|-B|--backupmarks|sichert eine vorhandene marks.vdr nach marks0.vdr|
-|-I|--saveinfo|speichert erkannte Änderungen in der info(.vdr) Datei (z.B. Anzahl Kanäle bei Dolbydigital). <br/> Da ab VDR 2.6. auch ein Zähler für Aufnahmefehler in der Info Datei gespeichert wird, sollte die Option nicht mehr verwendet werden. Sie wird in einer der zukünftigen Versionen entfernt.|
+|-B|--backupmarks|Sichert eine vorhandene marks.vdr nach marks0.vdr|
+|-I|--saveinfo|Speichert erkannte Änderungen in der info(.vdr) Datei (z.B. Anzahl Kanäle bei Dolbydigital). <br/> Da ab VDR 2.6. auch ein Zähler für Aufnahmefehler in der Info Datei gespeichert wird, sollte die Option nicht mehr verwendet werden. Sie wird in einer der zukünftigen Versionen entfernt.|
 |-L|--extractlogo=<direction>[,width,[height]]|extrahiert ein Logo von einer Aufnahme ins /tmp-Verzeichnis <br/> <direction> 0 = links oben, 1 = rechts oben, 2 = links unten, 3 = rechts unten<br/> <width>  (50-480), default 192 (SD) 288 (HD) <br/> <height> (20-250), default 100 (SD) 180 (HD)|
-|-O|--OSD|sendet eine OSD-Message an VDR für Start und Ende|
-|-R|--log2rec|speichert das Logfile ins Aufnahmeverzeichnis|
+|-O|--OSD|Sendet eine OSD-Message an VDR für Start und Ende|
+|-R|--log2rec|Speichert das Logfile ins Aufnahmeverzeichnis|
 |-T|--threads=<number>| Anzahl der Threads für libavcodec <br/> max. 16 (default: Anzahl der CPUs)|
 |-V|--version|zeigt die Versionsnummer und beendet markad dann|
 ||--ac3reencode|Re-encode AC3 Ton Spur und reduziere dabei die Lautstärke der Spur. Ziel ist es eine gleichlaute MP2 und AC3 Ton Spur zuerhalten. Erfordert --cut.|
 ||--autologo=<option>|0 = keine automatische Logo Extraktion, benutze vorhande Logos aus dem Logo Cache Verzeichnis <br/> 1 = veraltet, nicht benutzen <br/> 2 = aktiviert, extrahiere Logo aus der Aufnahme und speichere das Logo im Aufnahmeverzeichnis (default) |
-||--cut|schneide Aufnahme auf Basis der ermittelten Marken und speichere das Ergebnis in Aufnahmeverzeichnis. Die originale Aufnahme bleibt erhalten. |
+||--cut|Schneidet die Aufnahme auf Basis der ermittelten Marken und speichere das Ergebnis in Aufnahmeverzeichnis. Die originale Aufnahme bleibt erhalten. |
 ||--fullencode=<streams>|Reencode Video, welches --cut erzeugt <br/> <streams>  all  = behalte alle Video und Audio Streams der Aufnahme<br/> best = Nur der beste Video und Audio Stream wird erhalten |
 ||--fulldecode|Decodiere die Aufnahme vollständig (nicht nur i-Frames) und setze Marken an der exakten Stelle (sonst nur an i-Frame Position)
 ||--loglevel=<level>|Setzt das loglevel auf einen bestimmten Wert <br/> 1=error 2=info 3=debug 4=trace|
