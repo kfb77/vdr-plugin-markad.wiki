@@ -129,7 +129,7 @@ sudo service vdr restart
 |-O|--OSD|Sendet eine OSD-Message an VDR für Start und Ende|
 |-R|--log2rec|Speichert das Logfile ins Aufnahmeverzeichnis|
 |-T|--threads=<number>| Anzahl der Threads für libavcodec <br/> max. 16 (default: Anzahl der CPUs)|
-|-V|--version|zeigt die Versionsnummer und beendet markad dann|
+|-V|--version|zeigt die markad Versionsnummer|
 ||--ac3reencode|Re-encode AC3 Ton Spur und reduziere dabei die Lautstärke der Spur. Ziel ist es eine gleichlaute MP2 und AC3 Ton Spur zu erhalten. Erfordert --cut.|
 ||--autologo=<option>|0 = keine automatische Logo Extraktion, benutze vorhande Logos aus dem Logo Cache Verzeichnis <br/> 1 = veraltet, nicht benutzen <br/> 2 = aktiviert, extrahiere Logo aus der Aufnahme und speichere das Logo im Aufnahmeverzeichnis (default) |
 ||--cut|Schneidet die Aufnahme auf Basis der ermittelten Marken und speichere das Ergebnis in Aufnahmeverzeichnis. Die originale Aufnahme bleibt erhalten. |
