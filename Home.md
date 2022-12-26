@@ -66,7 +66,7 @@ Um das Schnittmarken zu verschieben, sollte man die Aufnahme starten und die ein
 Wer ohne Kopie schneiden möchte, sollte sich cutinplace mal genauer anschauen.
 
 ### Schneiden mit markad
-Aus markad selbst beinhaltet eine Schnittfunktion. Eine manuelle Optimierung der Marken ist hier nicht möglich, die original Aufnahme bleibt aber erhalten. Details zur Nutzung siehe Kapitel "Optionen".
+Auch markad selbst beinhaltet eine Schnittfunktion. Eine manuelle Optimierung der Marken ist hier nicht möglich, die original Aufnahme bleibt aber erhalten. Details zur Nutzung siehe Kapitel "Optionen".
 
 # Installation
 
