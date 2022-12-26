@@ -51,7 +51,9 @@ Generell ist die Logoerkennung die schlechteste aller möglichen Erkennungsarten
 
 ## Optimierung der Logo Marken
 Da wie oben beschrieben die Logoerkennung nur beschränkt zuverlässig und vom Zeitpunkt teilweise ungenau ist, versucht markad diese Marken weiter zu optimieren. Folgende Methoden werden hierzu verwendet:
+### Sonderlogos
 * Erkennen von Szenen, wo das Senderlogo durch Logos der aktuellen Sendung ersetzt wird. Dies wird dann ignoriert
+### Schwarzblende und Stellen ohne Tonsignal
 * Erkennung von kurzen Stellen vor oder nach der Logo Änderung, wo der Ton fehlt oder ein vollständig schwarzer Bildschirm gesendet wird. Logo Marken werden dann auf diese Stellen verschoben.
 
 ## Schneidefunktionen
