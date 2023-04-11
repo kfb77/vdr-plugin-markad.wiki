@@ -138,7 +138,7 @@ sudo service vdr restart
 ||--autologo=<option>|0 = keine automatische Logo Extraktion, benutze vorhande Logos aus dem Logo Cache Verzeichnis <br/> 1 = veraltet, nicht benutzen <br/> 2 = aktiviert, extrahiere Logo aus der Aufnahme und speichere das Logo im Aufnahmeverzeichnis (default) |
 ||--cut|Schneidet die Aufnahme auf Basis der ermittelten Marken und speichere das Ergebnis in Aufnahmeverzeichnis. Die originale Aufnahme bleibt erhalten. |
 ||--fullencode=<streams>|Reencode Video, welches --cut erzeugt <br/> <streams>  all  = behalte alle Video und Audio Streams der Aufnahme<br/> best = Nur der beste Video und Audio Stream wird erhalten |
-||--fulldecode|Decodiere die Aufnahme vollständig (nicht nur i-Frames) und setze Marken an der exakten Stelle (sonst nur an i-Frame Position)
+||--fulldecode|Decodiere die Aufnahme vollständig (nicht nur i-Frames) und setze Marken an der exakten Stelle (sonst nur an i-Frame Position). Da inzwischen viele Logo Unterbrechungen sehr kurz sind, ergibt dies deutlich bessere Marken. Die Laufzeit verlängert sich dadurch ca. um den Faktor 4.
 ||--loglevel=<level>|Setzt das loglevel auf einen bestimmten Wert <br/> 1=error 2=info 3=debug 4=trace|
 ||--markfile=\<markfilename\>|setzt einen anderen Namen für die Ausgabedatei der Marken, nur für Testzwecke|
 ||--nopid|erstellt keine markad.pid Datei im Aufnahmeverzeichnis|
