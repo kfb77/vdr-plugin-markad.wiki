@@ -94,7 +94,7 @@ Keine
 ## Softwareanforderungen
 * build-essential (gcc >= 4.8.4)
 * git
-* pkg-config
+* pkg-config or pkgconf
 * vdr-dev         (>= version 2.2)
 * libavcodec-dev  (zumindest libavcodec >= 56.57.100 (FFmpeg V2.7.2), empfohlen libavcodec >= 58.54.100 (FFmpeg V4.2.7))
 * libavformat-dev
@@ -109,7 +109,7 @@ Keine
 ### Beispiel Debian/Ubuntu
 ```
 cd /usr/src
-sudo apt-get install build-essential git pkg-config vdr-dev libavcodec-dev libavformat-dev libavfilter-dev libswresample-dev
+sudo apt-get install build-essential git pkgconf vdr-dev libavcodec-dev libavformat-dev libavfilter-dev libswresample-dev
 sudo git clone git://github.com/kfb77/vdr-plugin-markad
 cd vdr-plugin-markad
 sudo make all && sudo make install
