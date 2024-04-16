@@ -96,7 +96,7 @@ Keine
 * git
 * pkg-config or pkgconf
 * vdr-dev         (>= version 2.2)
-* libavcodec-dev  (zumindest libavcodec >= 56.57.100 (FFmpeg V2.7.2), empfohlen libavcodec >= 58.54.100 (FFmpeg V4.2.7))
+* libavcodec-dev  (zumindest libavcodec >= 56.60.100 (FFmpeg V2.8.17), empfohlen libavcodec >= 58.54.100 (FFmpeg V4.2.7))
 * libavformat-dev
 * libavfilter-dev
 * libswresample-dev
