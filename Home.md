@@ -116,35 +116,36 @@ sudo make all && sudo make install
 sudo service vdr restart
 ```
 # Start von markad
-markad kann entweder manuell aufgerufen werden oder aus dem VDR Plugin markad gestartet werden.
+markad kann entweder manuell aufgerufen werden oder vom VDR Plugin markad gestartet werden.
 
 ## Aufruf über das VDR markad Plugin
 Empfohlene Konfiguration des markad Plugins in den VDR Einstellungen für den Start von markad aus dem VDR Plugin:
 
 Einstellungen - Plugin 'markad'
-Ausführung: danach
-verwende VPS: ja
-protokolliere VPS Ereignisse: ja
-während einer anderen Aufnahme: nein
-während einer Wiedergabe: nein
-nur Kanäle mit Logo scannen: nein
-Herunterfahren verzögern?: ja
-Optimiere Marken (Überschneidungen und Logo Marken Optimierungen): ja
-OSD Meldung: nein
-SVDR Port Nummer: 6419
-ausführliches Logging: ja
-Log ins Aufnahmeverzeichnis: ja
-Hauptmenüeintrag verstecken: nein
-extrahiere Logos aus der Aufnahme: aktiviert
-vollständige Dekodierung der Aufnahme (WARNUNG: hoher CPU-Verbrauch): ja
+Ausführung: danach |
+verwende VPS: ja |
+protokolliere VPS Ereignisse: ja |
+während einer anderen Aufnahme: nein |
+während einer Wiedergabe: nein |
+nur Kanäle mit Logo scannen: nein |
+Herunterfahren verzögern?: ja |
+Optimiere Marken (Überschneidungen und Logo Marken Optimierungen): ja |
+OSD Meldung: nein |
+SVDR Port Nummer: 6419 |
+ausführliches Logging: ja |
+Log ins Aufnahmeverzeichnis: ja |
+Hauptmenüeintrag verstecken: nein |
+extrahiere Logos aus der Aufnahme: aktiviert |
+vollständige Dekodierung der Aufnahme (WARNUNG: hoher CPU-Verbrauch): ja |
 
 ## manueller Aufruf
-Empfohlene Konfiguration des markad Plugins in den VDR Einstellungen für den maunellen Start:
+Empfohlene Konfiguration des markad Plugins in den VDR Einstellungen für den manuellen Start:
 
-Einstellungen - Plugin 'markad'
-Ausführung: nie
-verwende VPS: ja
-protokolliere VPS Ereignisse: ja
+Einstellungen - Plugin 'markad' |
+Ausführung: nie |
+verwende VPS: ja |
+protokolliere VPS Ereignisse: ja |
+
 Der Aufruf erfolgt mit diesen empfohlene Parametern:
 markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 
