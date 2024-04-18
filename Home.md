@@ -121,6 +121,7 @@ markad kann entweder manuell aufgerufen werden oder vom VDR Plugin markad gestar
 ## Aufruf über das VDR markad Plugin
 Empfohlene Konfiguration des markad Plugins in den VDR Einstellungen für den Start von markad aus dem VDR Plugin:
 
+```
 Einstellungen - Plugin 'markad'|
 Ausführung: danach|
 verwende VPS: ja |
@@ -137,6 +138,7 @@ Log ins Aufnahmeverzeichnis: ja |
 Hauptmenüeintrag verstecken: nein |
 extrahiere Logos aus der Aufnahme: aktiviert |
 vollständige Dekodierung der Aufnahme (WARNUNG: hoher CPU-Verbrauch): ja |
+```
 
 ## manueller Aufruf
 Empfohlene Konfiguration des markad Plugins in den VDR Einstellungen für den manuellen Start:
