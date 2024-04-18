@@ -188,7 +188,7 @@ markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 # Support
 Verbesserungsvorschläge, Fragen, Probleme oder Bugs entweder als [Issue](https://github.com/kfb77/vdr-plugin-markad/issues) oder im [VDR Portal Forum](https://www.vdr-portal.de/) posten.
 
-Dabei markad mit zumindest folgenden Parameter ausführen
+Dabei markad mit zumindest folgenden Parameter ausführen:
 
 markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 
