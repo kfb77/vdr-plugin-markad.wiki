@@ -115,9 +115,40 @@ cd vdr-plugin-markad
 sudo make all && sudo make install
 sudo service vdr restart
 ```
+# Start von markad
+markad kann entweder manuell aufgerufen werden oder aus dem VDR Plugin markad gestartet werden.
 
-## Konfiguration
-### Optionen
+## Aufruf über das VDR markad Plugin
+Empfohlene Konfiguration des markad Plugins in den VDR Einstellungen für den Start von markad aus dem VDR Plugin:
+
+Einstellungen - Plugin 'markad'
+Ausführung: danach
+verwende VPS: ja
+protokolliere VPS Ereignisse: ja
+während einer anderen Aufnahme: nein
+während einer Wiedergabe: nein
+nur Kanäle mit Logo scannen: nein
+Herunterfahren verzögern?: ja
+Optimiere Marken (Überschneidungen und Logo Marken Optimierungen): ja
+OSD Meldung: nein
+SVDR Port Nummer: 6419
+ausführliches Logging: ja
+Log ins Aufnahmeverzeichnis: ja
+Hauptmenüeintrag verstecken: nein
+extrahiere Logos aus der Aufnahme: aktiviert
+vollständige Dekodierung der Aufnahme (WARNUNG: hoher CPU-Verbrauch): ja
+
+## manueller Aufruf
+Empfohlene Konfiguration des markad Plugins in den VDR Einstellungen für den maunellen Start:
+
+Einstellungen - Plugin 'markad'
+Ausführung: nie
+verwende VPS: ja
+protokolliere VPS Ereignisse: ja
+Der Aufruf erfolgt mit diesen empfohlene Parametern:
+markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
+
+### weitere Optionen
 |Kurz|Lang|Beschreibung|
 |:----|:-------|:------------------------------------------|
 |-b|--background|Lässt markad als Hintergrundprozess laufen|
@@ -148,12 +179,12 @@ sudo service vdr restart
 ||--svdrpport|Port für OSD-Meldung. Wird, falls vorhanden, aus der /etc/services gelesen. Sonst default: 2001 bis Version 3.0.24, 6419 ab Version 3.0.25|
 
 
-## Support
+# Support
 Verbesserungsvorschläge, Fragen, Probleme oder Bugs entweder als [Issue](https://github.com/kfb77/vdr-plugin-markad/issues) oder im [VDR Portal Forum](https://www.vdr-portal.de/) posten.
 
 Dabei markad mit zumindest folgenden Parameter ausführen
 
-markad --loglevel=3 --log2rec --fulldecode nice \<Pfad zur Aufnahme\>
+markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 
 und aus dem Aufnahmeverzeichnis die Dateien markad.log, markad.vps, vps.log, marks und info posten.
 
