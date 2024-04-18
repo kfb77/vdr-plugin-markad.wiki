@@ -150,7 +150,7 @@ verwende VPS: ja
 protokolliere VPS Ereignisse: ja
 ```
 
-Der Aufruf erfolgt mit diesen empfohlene Parametern:
+Der Aufruf wird folgenden Parametern empfohlen:
 
 markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 
