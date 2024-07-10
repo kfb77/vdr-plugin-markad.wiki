@@ -160,17 +160,15 @@ markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 |Kurz|Lang|Beschreibung|
 |:----|:-------|:------------------------------------------|
 |-b|--background|Lässt markad als Hintergrundprozess laufen|
-|-d|--disable=<option>|Schaltet Dekodierungen ab (nur verwenden, wenn man weiss was man macht!)1 = Videodekodierung abschalten, 2 = Audiodekodierung abschalten, 3 = Video- und Audiodekodierung abschalten|
 |-l|--logocachedir|Verzeichnis der Vergleichslogos|
 |-p|--priority|Priorität wenn markad als Hintergrundprozess läuft [20...-20] default: 20|
 |-r|--ioprio=\<class\>[,\<level\>] | I/O-Priorität vom markad Prozess <br/> class 1 = Echtzeit (level 0-7, default level: 4) <br/> class 2 = ausgewogen (level 0-7, default level: 4) <br/> class 3 = Leerlauf (hier gibt es keinen Level) <br/> markad default ist class = 3, also Leerlauf. Die ausgewähle I/O Priorität kann auf dem System nur wirken, wenn ein Diskscheduler verwendet wird, der auch I/O Prioritäten unterstützt (zum Beispiel [BFQ](https://docs.kernel.org/block/bfq-iosched.html)). Infos, wie man überprüfen kann welcher Scheduler verwendet wird und wie man diesen ändern kann, gibt es in den Wikis der verwendeten Distribution (zum Beispiel [Ubuntu IOSchedulers Wiki](https://wiki.ubuntu.com/Kernel/Reference/IOSchedulers)). Dieser Wert sollte nicht erhöht werden, da markad sehr I/O intensiv ist und somit andere Anwenung auf dem System beeinträchtigen kann.| </p>
 |-v|--verbose|erhöht den Log-Level, kann mehrfach angegeben werden|
 |-B|--backupmarks|Sichert eine vorhandene marks.vdr nach marks0.vdr|
-|-I|--saveinfo|Speichert erkannte Änderungen in der info(.vdr) Datei (z.B. Anzahl Kanäle bei Dolbydigital). <br/> Da ab VDR 2.6. auch ein Zähler für Aufnahmefehler in der Info Datei gespeichert wird, sollte die Option nicht mehr verwendet werden. Sie wird in einer der zukünftigen Versionen entfernt.|
-|-L|--extractlogo=<direction>[,width,[height]]|extrahiert ein Logo von einer Aufnahme ins /tmp-Verzeichnis <br/> <direction> 0 = links oben, 1 = rechts oben, 2 = links unten, 3 = rechts unten<br/> <width>  (50-480), default 192 (SD) 288 (HD) <br/> <height> (20-250), default 100 (SD) 180 (HD)|
+|-L|--extractlogo=<direction>[,width,[height]]|extrahiert ein Logo von einer Aufnahme ins Aufnahme Verzeichnis <br/> <direction> 0 = links oben, 1 = rechts oben, 2 = links unten, 3 = rechts unten<br/> <width>  (50-480), default 192 (SD) 288 (HD) <br/> <height> (20-250), default 100 (SD) 180 (HD)|
 |-O|--OSD|Sendet eine OSD-Message an VDR für Start und Ende|
 |-R|--log2rec|Speichert das Logfile ins Aufnahmeverzeichnis|
-|-T|--threads=<number>| Anzahl der Threads für libavcodec <br/> max. 16 (default: Anzahl der CPUs)|
+|-T|--threads=<number>| Anzahl der Threads für libavcodec <br/> max. 16 (default: 1)|
 |-V|--version|zeigt die markad Versionsnummer|
 ||--ac3reencode|Re-encode AC3 Ton Spur und reduziere dabei die Lautstärke der Spur. Ziel ist es eine gleichlaute MP2 und AC3 Ton Spur zu erhalten. Erfordert --cut.|
 ||--autologo=<option>|0 = keine automatische Logo Extraktion, benutze vorhande Logos aus dem Logo Cache Verzeichnis <br/> 1 = veraltet, nicht benutzen <br/> 2 = aktiviert, extrahiere Logo aus der Aufnahme und speichere das Logo im Aufnahmeverzeichnis (default) |
@@ -181,10 +179,14 @@ markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 ||--markfile=\<markfilename\>|setzt einen anderen Namen für die Ausgabedatei der Marken, nur für Testzwecke|
 ||--nopid|erstellt keine markad.pid Datei im Aufnahmeverzeichnis|
 ||--online={1,2} <br/> default is 1 | Wenn dieser Parameter angegeben ist, wird markad bei Aufruf mit cmd=before bereits während der Aufzeichnung gestartet. <br/> Ist --online=2 angegeben, passiert dies bei jeder Aufnahme, sonst nur bei live-Aufnahmen. <br/> Online-Scan startet ca. 10 Sekunden nach Beginn der Aufnahme und wird danach alle 15 Sekunden fortgesetzt.|
-||--pass1only|Nur den ersten Durchgang (Marken setzen)|
-||--pass2only|Nur den zweiten Durchgang (Überlappungserkennung)|
 ||--svdrphost|Zielrechner für OSD-Meldungen. Default: 127.0.0.1|
 ||--svdrpport|Port für OSD-Meldung. Wird, falls vorhanden, aus der /etc/services gelesen. Sonst default: 2001 bis Version 3.0.24, 6419 ab Version 3.0.25|
+||--hwaccel=\<Hardware Unterstützung Methode\> <br/> zum Beispiel: vdpau, cuda, vaapi, vulkan, ... <br/> grundsätzlich ist hier alles möglich, was von der verwendeten FFmpeg Version und der Hardware unterstützt wird. <br/> Es müssen die jeweiligen Anforderungen der Methode erfüllt sein 
+* vdpau benötigt ein funktionierendes X11 display
+* vaapi |
+|| add parameter:    --perftest>\n"
+                      run decoder performance test and compare software and hardware decoder\n"|
+
 
 
 # Support
