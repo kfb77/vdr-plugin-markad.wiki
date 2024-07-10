@@ -82,10 +82,12 @@ Das jeweils aktuelle Tag ist die empfohlene Version für Distributionen oder das
 Dies ist der aktuelle Stand der Weiterentwicklung. Hier gibt es keine Tags oder Versionen. Nutzung nur zu Testzwecken.
 
 ## Distributionen
-Folgende Distributionen stellen markad zur Verfügung
+Folgende VDR spezifische Distributionen stellen markad zur Verfügung
 * **yavdr** (vdr-plugin-markad-ng: [Ubuntu 20.04](https://launchpad.net/~yavdr/+archive/ubuntu/experimental-vdr), [Ubuntu 22.04](https://launchpad.net/~seahawk1986-hotmail/+archive/ubuntu/jammy-vdr))
 * **[MLD](https://www.minidvblinux.de/?lc=de)**
 * **[VDR4Arch](https://github.com/VDR4Arch/vdr4arch)**
+* **easyVDR**
+Darüber hinaus ist es über folgende Linux Distributionen verfügbar: Debian, Ubuntu und Fedora 
 
 
 ## Hardwareanforderungen
@@ -132,7 +134,6 @@ während einer anderen Aufnahme: nein
 während einer Wiedergabe: nein
 nur Kanäle mit Logo scannen: nein
 Herunterfahren verzögern?: ja
-Optimiere Marken (Überschneidungen und Logo Marken Optimierungen): ja
 OSD Meldung: nein
 SVDR Port Nummer: 6419
 ausführliches Logging: ja
@@ -140,6 +141,7 @@ Log ins Aufnahmeverzeichnis: ja
 Hauptmenüeintrag verstecken: nein
 extrahiere Logos aus der Aufnahme: aktiviert
 vollständige Dekodierung der Aufnahme (WARNUNG: hoher CPU-Verbrauch): ja
+Hardware Beschleunigung: Aus
 ```
 
 ## manueller Aufruf
