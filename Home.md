@@ -77,7 +77,7 @@ Auch markad selbst beinhaltet eine Schnittfunktion. Eine manuelle Optimierung de
 Das jeweils aktuelle Tag ist die empfohlene Version für Distributionen oder das selbst gebaute Programm.
 
 ### Entwickler Code
-[https//github.com/kfb77/vdr-plugin-markad/tree/V03](https://github.com/kfb77/vdr-plugin-markad/tree/V03)
+[https//github.com/kfb77/vdr-plugin-markad/tree/V04](https://github.com/kfb77/vdr-plugin-markad/tree/V04)
 
 Dies ist der aktuelle Stand der Weiterentwicklung. Hier gibt es keine Tags oder Versionen. Nutzung nur zu Testzwecken.
 
@@ -96,7 +96,8 @@ Keine
 * git
 * pkg-config or pkgconf
 * vdr-dev         (>= version 2.2)
-* libavcodec-dev  (zumindest libavcodec >= 56.60.100 (FFmpeg V2.8.17), empfohlen libavcodec >= 58.54.100 (FFmpeg V4.2.7))
+* libavcodec-dev  >= 58.54.100 (FFmpeg 4.2.7)
+                  für H.264 interlaced video with Hardware Unterstützung zu dekodieren wird mindestes 60.31.102 (FFmpeg 6.1.1) benötigt
 * libavformat-dev
 * libavfilter-dev
 * libswresample-dev
