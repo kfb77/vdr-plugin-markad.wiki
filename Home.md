@@ -96,8 +96,7 @@ Keine
 * git
 * pkg-config or pkgconf
 * vdr-dev         (>= version 2.2)
-* libavcodec-dev  >= 58.54.100 (FFmpeg 4.2.7)
-                  für H.264 interlaced video with Hardware Unterstützung zu dekodieren wird mindestes 60.31.102 (FFmpeg 6.1.1) benötigt
+* libavcodec-dev  >= 58.54.100 (FFmpeg 4.2.7). Um H.264 interlaced video mit Hardware Unterstützung zu dekodieren wird mindestes 60.31.102 (FFmpeg 6.1.1) benötigt.
 * libavformat-dev
 * libavfilter-dev
 * libswresample-dev
@@ -113,8 +112,10 @@ cd /usr/src
 sudo apt-get install build-essential git pkgconf vdr-dev libavcodec-dev libavformat-dev libavfilter-dev libswresample-dev
 sudo git clone git://github.com/kfb77/vdr-plugin-markad
 cd vdr-plugin-markad
-sudo make all && sudo make install
-sudo service vdr restart
+sudo make all
+sudo service vdr stop
+sudo make install
+sudo service vdr start
 ```
 # Start von markad
 markad kann entweder manuell aufgerufen werden oder vom VDR Plugin markad gestartet werden.
