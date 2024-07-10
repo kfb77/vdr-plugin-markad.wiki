@@ -181,9 +181,11 @@ markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 ||--online={1,2} <br/> default is 1 | Wenn dieser Parameter angegeben ist, wird markad bei Aufruf mit cmd=before bereits während der Aufzeichnung gestartet. <br/> Ist --online=2 angegeben, passiert dies bei jeder Aufnahme, sonst nur bei live-Aufnahmen. <br/> Online-Scan startet ca. 10 Sekunden nach Beginn der Aufnahme und wird danach alle 15 Sekunden fortgesetzt.|
 ||--svdrphost|Zielrechner für OSD-Meldungen. Default: 127.0.0.1|
 ||--svdrpport|Port für OSD-Meldung. Wird, falls vorhanden, aus der /etc/services gelesen. Sonst default: 2001 bis Version 3.0.24, 6419 ab Version 3.0.25|
-||--hwaccel=\<Methode\>| <br/> zum Beispiel: vdpau, cuda, vaapi, vulkan, ... <br/> grundsätzlich ist hier alles möglich, was von der verwendeten FFmpeg Version und der Hardware unterstützt wird. <br/> Es müssen die jeweiligen Anforderungen der Methode erfüllt sein 
-* vdpau benötigt ein funktionierendes X11 display
-* vaapi |
+||--hwaccel=\<Methode\>| <br/> Methode: vdpau, cuda, vaapi, vulkan, ... <br/>
+grundsätzlich ist hier alles möglich, was von der verwendeten FFmpeg Version und der Hardware unterstützt wird. <br/> 
+Es müssen die jeweiligen Anforderungen der Methode erfüllt sein: <br/>
+vdpau: benötigt ein funktionierendes X11 display <br/>
+vaapi: schreibende Zugriff von markad auf /dev/dri/* |
 || add parameter:    --perftest>\n"
                       run decoder performance test and compare software and hardware decoder\n"|
 
