@@ -94,11 +94,12 @@ Darüber hinaus ist es über folgende Linux Distributionen verfügbar: Debian, U
 Keine
 
 ## Softwareanforderungen
-* build-essential (gcc >= 4.8.4)
+* build-essential 
+* gcc             >= 4.8.4
 * git
 * pkg-config or pkgconf
-* vdr-dev         (>= version 2.2)
-* libavcodec-dev  >= 58.54.100 (FFmpeg 4.2.7). Um H.264 interlaced video mit Hardware Unterstützung zu dekodieren wird mindestes 60.31.102 (FFmpeg 6.1.1) benötigt.
+* vdr-dev         >= version 2.2
+* libavcodec-dev  >= 58.54.100 (FFmpeg 4.2.7)
 * libavformat-dev
 * libavfilter-dev
 * libswresample-dev
