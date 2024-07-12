@@ -87,7 +87,8 @@ Folgende VDR spezifische Distributionen stellen markad zur Verfügung
 * **[MLD](https://www.minidvblinux.de/?lc=de)**
 * **[VDR4Arch](https://github.com/VDR4Arch/vdr4arch)**
 * **easyVDR**
-* Darüber hinaus ist es in folgenden Linux Distributionen enthalten: Debian, Ubuntu und Fedora 
+
+Darüber hinaus ist es in folgenden Linux Distributionen enthalten: Debian, Ubuntu und Fedora 
 
 
 ## Hardwareanforderungen
