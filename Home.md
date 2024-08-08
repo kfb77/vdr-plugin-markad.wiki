@@ -79,7 +79,7 @@ Das jeweils aktuelle Tag ist die empfohlene Version für Distributionen oder das
 ### Entwickler Code
 [https//github.com/kfb77/vdr-plugin-markad/tree/V04](https://github.com/kfb77/vdr-plugin-markad/tree/V04)
 
-Dies ist der aktuelle Stand der Weiterentwicklung. Hier gibt es keine Tags oder Versionen. Nutzung nur zu Testzwecken.
+Dies ist der aktuelle Stand der Weiterentwicklung. Hier gibt es keine Tags. Nutzung nur zu Testzwecken.
 
 ## Distributionen
 Folgende VDR spezifische Distributionen stellen markad zur Verfügung
