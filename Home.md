@@ -177,7 +177,7 @@ markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 ||--ac3reencode|Re-encode AC3 Ton Spur und reduziere dabei die Lautstärke der Spur. Ziel ist es eine gleichlaute MP2 und AC3 Ton Spur zu erhalten. Erfordert --cut.|
 ||--autologo=<option>|0 = benutze nur vorhandene Logos aus dem Logo Cache Verzeichnis <br/> 1 = extrahiere Logo aus der Aufnahme, falls nicht möglich, benutze ein vorhandenes Logo im Logo Cache <br/> 2 = benutze ein vorhandenes Logo im Logo Cache, falls keines vorhanden, extrahiere Logo aus der Aufnahme und speichere das Logo im Aufnahmeverzeichnis (default) |
 ||--cut|Schneidet die Aufnahme auf Basis der ermittelten Marken und speichere das Ergebnis in Aufnahmeverzeichnis. Die originale Aufnahme bleibt erhalten. |
-||--smartencode|benötigt --cut, frame genauer Schnitt, re-encode Video nur vor/nach an den Marken|
+||--smartencode|benötigt --cut, frame genauer Schnitt, re-encode Video nur vor/nach den Schnittmarken|
 ||--fullencode=<streams>|Reencode Video, welches --cut erzeugt <br/> <streams>  all  = behalte alle Video und Audio Streams der Aufnahme<br/> best = Nur der beste Video und Audio Stream wird erhalten |
 ||--fulldecode|Decodiere die Aufnahme vollständig (nicht nur i-Frames) und setze Marken an der exakten Stelle (sonst nur an i-Frame Position). Da inzwischen viele Logo Unterbrechungen sehr kurz sind, ergibt dies deutlich bessere Marken. Die Laufzeit verlängert sich dadurch ca. um den Faktor 4.
 ||--loglevel=<level>|Setzt das loglevel auf einen bestimmten Wert <br/> 1=error 2=info 3=debug 4=trace|
