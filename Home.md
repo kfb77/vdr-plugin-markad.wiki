@@ -94,6 +94,9 @@ Darüber hinaus ist es in folgenden Linux Distributionen enthalten: Debian, Ubun
 ## Hardwareanforderungen
 Keine
 
+## Systemanforderungen
+Die Video Festplatte muss mit der Option "noatime" gemounted werden (Eintrag unter /etc/fsttab in der Spalte Options).
+
 ## Softwareanforderungen
 * build-essential 
 * gcc             >= 4.8.4
