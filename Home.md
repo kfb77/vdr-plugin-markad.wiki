@@ -148,6 +148,7 @@ extrahiere Logos aus der Aufnahme: aktiviert
 vollständige Dekodierung der Aufnahme (WARNUNG: hoher CPU-Verbrauch): ja
 Hardware Beschleunigung: Aus
 ```
+Wenn markad über das Plugin gestartet wurde, werden im VDR Menu unter "markad Status" alle zur Zeit aktiven markad Prozesse angezeigt. markad Prozesse, die nicht über das Plugin gestartet wurden, wenn hier nicht angezeigt.
 
 ## manueller Aufruf
 Empfohlene Konfiguration des markad Plugins in den VDR Einstellungen für den manuellen Start:
