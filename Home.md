@@ -148,7 +148,7 @@ extrahiere Logos aus der Aufnahme: aktiviert
 vollständige Dekodierung der Aufnahme (WARNUNG: hoher CPU-Verbrauch): ja
 Hardware Beschleunigung: Aus
 ```
-Wenn markad über das VDR markad Plugin vor/nach Aufnahme Ende oder über "svdrpsend PLUG markad mark <Pfad zur Aufnahme>" gestartet wurde, werden im VDR Menu unter "markad Status" alle zur Zeit aktiven markad Prozesse angezeigt. Diese werden dann auch zur Verzögerung des Herunterfahren vom Rechner durch den VDR überwacht.
+Wenn markad über das VDR markad Plugin vor/nach Aufnahme Ende oder über "svdrpsend PLUG markad mark \<Pfad zur Aufnahme\>" gestartet wurde, werden im VDR Menu unter "markad Status" alle zur Zeit aktiven markad Prozesse angezeigt. Diese werden dann auch zur Verzögerung des Herunterfahren vom Rechner durch den VDR überwacht.
 markad Prozesse, die über Befehlszeile oder Skript gestartet wurden, wenn hier nicht angezeigt und nicht überwacht.
 
 ## manueller Aufruf
