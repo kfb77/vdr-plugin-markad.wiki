@@ -2,7 +2,7 @@
 
 Please choose your language / Bitte wählen Sie Ihre Sprache:
 
-## 🇬🇧 [English Documentation (EN)](Home EN)
+## 🇬🇧 [English Documentation (EN)](Home_EN)
 Go to the English version of the markad documentation.
 
 ---
