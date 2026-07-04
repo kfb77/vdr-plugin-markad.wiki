@@ -192,6 +192,8 @@ markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 ||--svdrphost|Zielrechner für OSD-Meldungen. Default: 127.0.0.1|
 ||--svdrpport|Port für OSD-Meldung. Wird, falls vorhanden, aus der /etc/services gelesen. Sonst default: 2001 bis Version 3.0.24, 6419 ab Version 3.0.25|
 ||--hwaccel=\<Methode\>| Methode: vdpau, cuda, vaapi, vulkan, ... <br/> Grundsätzlich ist hier alles möglich, was von der verwendeten FFmpeg Version und der Hardware unterstützt wird. <br/>  Liste der Methoden: ffmpeg -hide_banner -hwaccels <br/> Liste der Encoder: ffmpeg -hide_banner -encoders \| grep \<Methode\> <br/> Es müssen die jeweiligen Anforderungen der Methode erfüllt sein: <br/> **vdpau:** benötigt ein funktionierendes X11 display <br/> **vaapi:** erfordert Intel GPU, schreibender Zugriff von markad auf /dev/dri/*, für Encoding wird intel-media-va-driver-non-free benötigt <br/> Sollte die verwendete FFmpeg Version oder die Hardware die gewünschte Methode (oder einzelne Codecs) nicht unterstützen, verwendet markad den Software Decoder. <br/> Encoding mit Hardwareunterstützung ist nur möglich, wenn die gesamte Aufnahme in einer TS vorliegt, sonst wird ebenfalls wieder der Software Encoder verwendet. |
+||--hwaccel-device=<Pfad_zum_Gerät>|Pfad zum zu verwendenden Hardware-Beschleunigungsgerät. Nützlich für Multi-GPU-Systeme, um das Standardgerät zu umgehen, z. B.: /dev/dri/renderD129|
+||--vaapi-driver=<Treiber_Name>|Erzwingt einen bestimmten VA-API-Treibernamen über das FFmpeg-Dictionary. Umgeht verworfene Umgebungsvariablen bei der Ausführung via sudo, z. B.: i965, iHD|
 || --perftest | führt einen Performance Test durch und schreibt einen Vergleich zwischen Hardware- und Software Decoder in das Log File|
 
 
