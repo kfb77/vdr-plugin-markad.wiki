@@ -173,7 +173,6 @@ markad --loglevel=3 --log2rec --vps --fulldecode nice <path to recording>
 |-p|--priority|Priority when markad runs as a background process [20...-20] default: 20|
 |-r|--ioprio=<class>[,<level>] | I/O priority of the markad process <br/> class 1 = Realtime (level 0-7, default level: 4) <br/> class 2 = Best-effort (level 0-7, default level: 4) <br/> class 3 = Idle (no level for this class) <br/> markad default is class = 3 (Idle). The selected I/O priority only takes effect on the system if a disk scheduler that supports I/O priorities is used (for example [BFQ](https://docs.kernel.org/block/bfq-iosched.html)). Information on how to check which scheduler is active and how to change it can be found in the wiki of the respective distribution (for example [Ubuntu IOSchedulers Wiki](https://wiki.ubuntu.com/Kernel/Reference/IOSchedulers)). This value should not be increased, as markad is highly I/O intensive and may otherwise affect other applications on the system.|
 |-v|--verbose|Increases the log level, can be specified multiple times|
-
 |-B|--backupmarks|Backs up an existing marks.vdr to marks0.vdr|
 |-L|--extractlogo=<direction>[,width,[height]]|Extracts a logo from a recording into the recording directory <br/> <direction> 0 = top left, 1 = top right, 2 = bottom left, 3 = bottom right<br/> <width>  (50-480), default 192 (SD) 288 (HD) <br/> <height> (20-250), default 100 (SD) 180 (HD)|
 |-O|--OSD|Sends an OSD message to VDR for start and end|
