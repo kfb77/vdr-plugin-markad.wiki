@@ -152,6 +152,7 @@ If markad was started via the VDR markad plugin before/after the recording ends,
 markad processes started via the command line or script are not displayed here and are not monitored.
 
 ## Manual Execution
+### Plugin Base Configuration for manual Execution
 Recommended configuration of the markad plugin in the VDR settings for manual execution:
 
 ```
@@ -160,6 +161,10 @@ Execution: never
 use VPS: yes
 log VPS events: yes
 ```
+
+### manual execution of markad
+markad [options] <cmd> \<path to recording\>
+
 Execution is recommended with the following parameters:
 
 markad --loglevel=3 --log2rec --vps --fulldecode nice <path to recording>
@@ -195,6 +200,16 @@ markad --loglevel=3 --log2rec --vps --fulldecode nice <path to recording>
 ||--hwaccel-device=<path_to_device>|Path to the hardware acceleration device to use. Useful for multi-GPU systems to bypass the default device, e.g.: /dev/dri/renderD129|
 ||--vaapi-driver=<driver_name>|Forces a specific VA-API driver name via the FFmpeg dictionary. Bypasses dropped environment variables when running via sudo, e.g.: i965, iHD|
 || --perftest | Performs a performance test and writes a comparison between the hardware and software decoder into the log file|
+|cmd | one of: ||
+||-|dummy-parameter if called directly|
+||nice|runs markad directly and with nice(19)|
+||after|markad started by vdr after the recording is complete|
+|||only used by markad plugin internal call, do not use it for command line start|
+||before|markad started by vdr before the recording is complete, only valid together with --online|
+|||only used by markad plugin internal call, do not use it for command line start|
+||edited|markad started by vdr in edit function and exits immediately|
+|||only used by markad plugin internal call, do not use it for command line start|
+
 
 # Support
 Suggestions for improvement, questions, problems, or bugs can be posted either as an [Issue](https://github.com/kfb77/vdr-plugin-markad/issues) or in the [VDR Portal Forum](https://www.vdr-portal.de/).
