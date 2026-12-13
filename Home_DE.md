@@ -199,15 +199,15 @@ markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 ||--hwaccel-device=<Pfad_zum_Gerät>|Pfad zum zu verwendenden Hardware-Beschleunigungsgerät. Nützlich für Multi-GPU-Systeme, um das Standardgerät zu umgehen, z. B.: /dev/dri/renderD129|
 ||--vaapi-driver=<Treiber_Name>|Erzwingt einen bestimmten VA-API-Treibernamen über das FFmpeg-Dictionary. Umgeht verworfene Umgebungsvariablen bei der Ausführung via sudo, z. B.: i965, iHD|
 || --perftest | führt einen Performance Test durch und schreibt einen Vergleich zwischen Hardware- und Software Decoder in das Log File|
-|| cmd | mögliche Werte: |
-||| - | dummy parameter if called directly
-              nice         runs markad directly and with nice(19)
-              after        markad started by VDR after the recording is complete
-                           only used by markad plugin internal call, do not use it for command line start
-              before       markad started by VDR before the recording is complete, only valid together with --online
-                           only used by markad plugin internal call, do not use it for command line start
-              edited       markad started by VDR in edit function and exits immediately
-                           only used by markad plugin internal call, do not use it for command line start
+| cmd | mögliche Werte:||
+|| - | Dummy Parameter für direkten Start |
+|| nice | direkter Start mit niedrigster CPU Priorität|
+|| after        markad started by VDR after the recording is complete|
+||| only used by markad plugin internal call, do not use it for command line start|
+|| before       markad started by VDR before the recording is complete, only valid together with --online|
+||| only used by markad plugin internal call, do not use it for command line start|
+|| edited       markad started by VDR in edit function and exits immediately|
+||| only used by markad plugin internal call, do not use it for command line start|
 
 
 # Support
