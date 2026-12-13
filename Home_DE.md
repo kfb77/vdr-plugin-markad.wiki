@@ -152,6 +152,7 @@ Wenn markad über das VDR markad Plugin vor/nach Aufnahme Ende oder über "svdrp
 markad Prozesse, die über Befehlszeile oder Skript gestartet wurden, wenn hier nicht angezeigt und nicht überwacht.
 
 ## manueller Aufruf
+### Plugin Basis Konfiguration für manuellen Aufruf
 Empfohlene Konfiguration des markad Plugins in den VDR Einstellungen für den manuellen Start:
 
 ```
@@ -161,11 +162,10 @@ verwende VPS: ja
 protokolliere VPS Ereignisse: ja
 ```
 
-Manueller Aufruf:
+### Manueller Aufruf von markad
+markad [options] <cmd> \<Pfad zur Aufnahme\>
 
-markad [options] <cmd> <Pfad zur Aufnahme>
-
-Der Aufruf wird folgenden Parametern empfohlen:
+Der Aufruf wird mit folgenden Parametern empfohlen:
 
 markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 
