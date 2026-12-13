@@ -58,8 +58,8 @@ Erkennung von kurzen Stellen vor oder nach der Logo Änderung, wo der Ton fehlt 
 ### VPS
 Die VPS Signale können während der Aufnahme aufgezeichnet (marks.vps) werden um sie später zur Optimierung der Marken zu verwenden. Sollte das epg2vdr Plugin installiert sein, muss "DVB/EPG in Datenbank eintragen" auf "Ja" gesetzt sein.
 
-## Schneidefunktionen
-Wer mit markad Werbung in Filmen markiert hat, sollte nicht unbesehen die Schneidefunktion in VDR für diesen Film aktivieren. Je nachdem, wie ein Sender Werbung einblendet, können einige Werbebilder erhalten bleiben oder einige Filmbilder zu viel rausgeschnitten werden. Auch am Anfang können Szenen verloren gehen, wenn z.B., der Film schon begonnen hat, aber der Text mit dem Vorspann erst später gezeigt wird.
+## Schnittfunktionen
+Wer mit markad Werbung in Filmen markiert hat, sollte nicht unbesehen die Schnittfunktion in VDR für diesen Film aktivieren. Je nachdem, wie ein Sender Werbung einblendet, können einige Werbebilder erhalten bleiben oder einige Filmbilder zu viel rausgeschnitten werden. Auch am Anfang können Szenen verloren gehen, wenn z.B., der Film schon begonnen hat, aber der Text mit dem Vorspann erst später gezeigt wird.
 
 ### Schnittmarken in VDR verschieben
 Um das Schnittmarken zu verschieben, sollte man die Aufnahme starten und die einzelnen Schnittmarken mit den Tasten [7] (springt zurück) oder [9] (springt vor) der Fernbedienung ansteuern und mit [4] (zurück) oder [6] (vor) feinjustieren. Ist man mit dem Ergebnis zufrieden, drückt man die [2]: Der Schnitt wird nun gestartet.
@@ -200,6 +200,14 @@ markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 ||--vaapi-driver=<Treiber_Name>|Erzwingt einen bestimmten VA-API-Treibernamen über das FFmpeg-Dictionary. Umgeht verworfene Umgebungsvariablen bei der Ausführung via sudo, z. B.: i965, iHD|
 || --perftest | führt einen Performance Test durch und schreibt einen Vergleich zwischen Hardware- und Software Decoder in das Log File|
 || cmd | mögliche Werte: |
+||| - | dummy parameter if called directly
+              nice         runs markad directly and with nice(19)
+              after        markad started by VDR after the recording is complete
+                           only used by markad plugin internal call, do not use it for command line start
+              before       markad started by VDR before the recording is complete, only valid together with --online
+                           only used by markad plugin internal call, do not use it for command line start
+              edited       markad started by VDR in edit function and exits immediately
+                           only used by markad plugin internal call, do not use it for command line start
 
 
 # Support
