@@ -202,12 +202,12 @@ markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 | cmd | mögliche Werte:||
 || - | Dummy Parameter für direkten Start |
 || nice | direkter Start mit niedrigster CPU Priorität|
-|| after        markad started by VDR after the recording is complete|
-||| only used by markad plugin internal call, do not use it for command line start|
-|| before       markad started by VDR before the recording is complete, only valid together with --online|
-||| only used by markad plugin internal call, do not use it for command line start|
-|| edited       markad started by VDR in edit function and exits immediately|
-||| only used by markad plugin internal call, do not use it for command line start|
+|| after | markad vom VDR Plugin gestartet nach Ende der Aufnahme|
+||| nur für markad plugin internen Aufruf, nicht für Befehlszeile verwenden|
+|| before | markad vom VDR Plugin gestartet bevor Aufnahme vollständig ist|
+||| nur für markad plugin internen Aufruf, nicht für Befehlszeile verwenden|
+|| edited | markad vom VDR Plugin nach VDR Edit Funktion gestartet|
+||| nur für markad plugin internen Aufruf, nicht für Befehlszeile verwenden|
 
 
 # Support
