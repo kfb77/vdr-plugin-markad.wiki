@@ -161,6 +161,10 @@ verwende VPS: ja
 protokolliere VPS Ereignisse: ja
 ```
 
+Manueller Aufruf:
+
+markad [options] <cmd> <Pfad zur Aufnahme>
+
 Der Aufruf wird folgenden Parametern empfohlen:
 
 markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
@@ -195,6 +199,7 @@ markad --loglevel=3 --log2rec --vps --fulldecode nice \<Pfad zur Aufnahme\>
 ||--hwaccel-device=<Pfad_zum_Gerät>|Pfad zum zu verwendenden Hardware-Beschleunigungsgerät. Nützlich für Multi-GPU-Systeme, um das Standardgerät zu umgehen, z. B.: /dev/dri/renderD129|
 ||--vaapi-driver=<Treiber_Name>|Erzwingt einen bestimmten VA-API-Treibernamen über das FFmpeg-Dictionary. Umgeht verworfene Umgebungsvariablen bei der Ausführung via sudo, z. B.: i965, iHD|
 || --perftest | führt einen Performance Test durch und schreibt einen Vergleich zwischen Hardware- und Software Decoder in das Log File|
+|| cmd | mögliche Werte: |
 
 
 # Support
